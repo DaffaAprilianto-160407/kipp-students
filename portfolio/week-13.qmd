@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -12,14 +12,214 @@ categories: [Public, Contribution]
 
 Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
 
-## Evidence wajib
+## Konteks dan pilihan gagasan
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+Gagasan yang saya bawa ke publik berasal dari Tugas Besar IF2040 Pemodelan Basis Data, yaitu perancangan basis data relasional untuk sistem pemesanan perjalanan fiktif BasdatTravel (kelompok K01-G06). Di proyek itu saya merancang kelompok data hotel, mulai dari ERD pada Milestone 1, skema relasional pada Milestone 2, hingga normalisasi pada Milestone 3.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+Gagasan ini dipilih karena jaraknya dengan publik paling jauh. Istilah seperti *entity*, *foreign key*, dan *functional dependency* sehari-hari saya pakai di laporan teknis, tetapi hampir tidak pernah saya jelaskan kepada orang di luar mata kuliah.
 
-{{< include ../includes/evidence-template.md >}}
+Seluruh rangkaian berlangsung pada 5 Desember 2026: artefak disusun pada Lembar Kerja Bab 13, izin penggunaan proyek diminta kepada anggota kelompok, pitch diunggah ke story WhatsApp, lalu penjelasan lengkap diuji kepada tiga pengamat dalam tiga putaran revisi.
+
+## Public character, target, objective, dan TAIDA map
+
+**Public character:** saya hadir sebagai **mahasiswa yang menjelaskan proyek kelompoknya**, bukan sebagai juru bicara ITB, bukan sebagai ahli basis data, dan bukan sebagai pihak yang menawarkan produk. Karena itu, setiap format menyebut bahwa BasdatTravel adalah proyek kuliah fiktif yang diuji dengan data contoh, dan memakai kata "kami" untuk menandai bahwa proyek ini milik kelompok.
+
+**Public persons yang benar-benar terlibat:**
+
+| Person | Context | Yang dibutuhkan dari pesan | Bagaimana saya melayaninya |
+|---|---|---|---|
+| A | Tidak terlibat dalam proyek; menerima pesan pribadi | Penjelasan tanpa jargon | Pitch dan Format B dengan analogi resepsionis |
+| W | Bukan mahasiswa teknik/IT (dinyatakan sendiri); membalas story dengan "waw" | Contoh sehari-hari dan dampak yang terbayang | Format B; tertarik setelah pitch, sesuai ajakan "Mau lihat cara kerjanya?" |
+| B | Mahasiswa IT; langsung mengenali proyek ("tubes basdat yak") | Penyederhanaan yang tetap benar secara teknis | Format B ditambah pertanyaan khusus: "ada penyederhanaan yang salah atau nyesatin ngga?" |
+| O | Anggota kelompok K01-G06, ikut memiliki proyek | Proyek kelompok tidak dipakai tanpa sepengetahuannya | Izin diminta sebelum publikasi |
+| 5 penonton story WhatsApp | Kontak pribadi dengan latar beragam, tidak dikenali satu per satu | Pesan yang tetap benar walau hanya dibaca sekilas | Pitch singkat dengan keterangan "proyek kuliah, sistem fiktif, data contoh" |
+
+Pembaca yang tidak terlibat langsung tetapi tetap saya perhitungkan adalah asisten atau dosen PBD, yang dapat melihat apakah klaim melebihi apa yang dikerjakan kelompok.
+
+**Objective:** publik memahami satu gagasan inti, yaitu bahwa data yang disusun dengan prinsip "satu fakta, satu tempat" lebih mudah dijaga tetap konsisten, sekaligus memahami batas rancangan ini beserta dampaknya.
+
+**TAIDA map:**
+
+| Tahap | Rancangan | Bukti yang teramati |
+|---|---|---|
+| Target | Orang awam yang pernah memakai aplikasi pemesanan perjalanan atau hotel | Story ditonton 5 orang |
+| Attention | Pengalaman yang dikenal: data pesanan tercatat dua kali, atau alamat hotel berbeda di dua tempat | 2 dari 5 penonton membalas story |
+| Interest | Tabel sebelum dan sesudah dirapikan | W dan B bersedia membaca penjelasan lengkap |
+| Desire | Memahami mengapa susunan data di balik aplikasi ikut menentukan apakah datanya bisa dipercaya | W: "gampang dimengerti walau aku bukan anak teknik" |
+| Action | Bertanya atau meminta penjelasan lanjutan ("Mau lihat cara kerjanya?"), tanpa ajakan membeli, mengunduh, atau membagikan | Dua balasan story berlanjut menjadi percakapan dan penilaian |
+
+Primary action sengaja dibuat ringan dan berupa pertanyaan terbuka, karena objective-nya pemahaman, bukan penyebaran. Angka 5 penonton dan 2 balasan saya catat sebagai reach dan respons awal, bukan sebagai bukti bahwa publik luas sudah memahami gagasan ini.
+
+## Core meaning dan detoks jargon
+
+**Penjelasan asli:**
+
+> Sistem BasdatTravel dimodelkan dengan *Entity-Relationship Diagram* (ERD) yang memuat entitas kuat, entitas lemah, atribut, serta *relationship* dengan kardinalitas dan partisipasi tertentu. ERD tersebut dipetakan ke skema relasional; setiap relasi memiliki *primary key*, dan *foreign key* digunakan untuk menjaga integritas referensial antarrelasi. Skema relasional kemudian dianalisis menggunakan *functional dependency* dan dinormalisasi untuk menghilangkan redundansi serta anomali *insert*, *update*, dan *delete*.
+
+**Core meaning yang tidak boleh berubah:** setiap fakta (data pelanggan, hotel, kamar, dan pemesanan) hanya dicatat satu kali di tempat yang tepat dan saling terhubung melalui rujukan, sehingga data tidak dobel, tidak saling bertentangan, dan tidak ikut hilang ketika data lain dihapus.
+
+**Batas yang wajib ikut terbawa:** rancangan diuji dengan data contoh, belum dipakai sistem nyata, dan tidak otomatis membuat aplikasi bebas *bug*, cepat, atau kebal dari salah input.
+
+| Jargon | Terjemahan publik |
+|---|---|
+| ERD | Denah data, seperti denah rumah sebelum rumahnya dibangun |
+| *Primary key* dan *foreign key* | Nomor identitas unik (seperti NIK) dan rujukan ke data lain (menulis NIK di formulir alih-alih menyalin seluruh isi KTP) |
+| Normalisasi | Merapikan data agar satu fakta hanya dicatat di satu tempat |
+| Anomali *insert*, *update*, *delete* | Kekacauan akibat salinan ganda: data saling bertentangan setelah diubah, atau informasi ikut hilang ketika satu catatan dihapus |
+
+Satu penyederhanaan saya sadari berisiko: "satu fakta, satu tempat" tidak mencakup seluruh isi normalisasi, misalnya analisis *functional dependency* secara formal. Penyederhanaan ini tetap dipakai karena tidak membalik makna, dan istilah "normalisasi" tetap disebut pada Format B agar publik yang ingin tahu lebih jauh punya kata kunci untuk mencari. Ketepatannya kemudian diuji kepada B sebagai pengamat IT (lihat bagian response).
+
+## Public artifact
+
+Gagasan yang sama dikemas ke dalam empat format, ditambah satu unggahan publik.
+
+**Unggahan story WhatsApp (5 Desember 2026):**
+
+> Pernah data pesananmu tercatat dua kali, atau alamat hotelnya beda di dua tempat? Salah satu penyebabnya bisa ada di cara data disusun. Di proyek kuliah, kami merancang basis data perjalanan yang mencatat setiap fakta sekali saja. Mau lihat cara kerjanya?
+>
+> *(proyek kuliah IF2040 Pemodelan Basis Data ITB, sistem fiktif "BasdatTravel", diuji dengan data contoh, bukan sistem nyata)*
+>
+> balas aja kalau penasaran atau ada yang bikin bingung 🙌
+
+Isi utamanya adalah Format A (pitch 40 kata, batas 45). Kata "bisa" pada kalimat kedua dipilih dengan sengaja: saya tidak memiliki data yang menunjukkan bahwa susunan data adalah penyebab *utama* data dobel di aplikasi nyata, sehingga klaimnya dibatasi menjadi "salah satu penyebab yang mungkin". Keterangan dalam kurung ditaruh di dalam unggahan agar batas proyek tetap terbawa bila story di-screenshot.
+
+**Format B, penjelasan 3 menit:** analogi resepsionis hotel yang menyalin alamat hotel di setiap baris buku besar, lalu tiga langkah mekanisme (denah data, tabel terpisah dengan nomor identitas dan rujukan, pemeriksaan ulang data ganda), disertai tabel berikut:
+
+| Sebelum dirapikan (satu tabel besar) | Sesudah dirapikan (tabel terpisah) |
+|---|---|
+| Setiap baris pesanan menyalin nama dan alamat hotel | Tabel *Hotel*: alamat hotel dicatat satu kali |
+| Alamat hotel muncul berulang di ratusan baris | Tabel *Pemesanan*: hanya menyimpan nomor identitas hotel |
+| Ganti alamat = ganti ratusan baris | Ganti alamat = ganti satu baris |
+| Hapus pesanan terakhir = info hotel ikut hilang | Hapus pesanan = data hotel tetap ada |
+
+Bagian "Batasan Jujur" pada Format B mengalami dua kali revisi berdasarkan respons pengamat (lihat bagian response dan correction).
+
+**Format C, siaran pers (198 kata):** berjudul "Mahasiswa STI ITB Merancang Basis Data Pemesanan Perjalanan yang Mencatat Setiap Fakta Satu Kali", ditulis dengan kalimat aktif, menyebut tiga milestone sebagai bukti proses, dan memuat satu paragraf khusus tentang batas rancangan.
+
+**Format D, rancangan infografis empat panel:** "Satu Fakta, Satu Tempat: Cara Basis Data BasdatTravel Menjaga Data Pemesanan Tetap Konsisten". Panel 1 menampilkan masalah (hotel yang sama dengan dua alamat), panel 2 solusi (tabel pelanggan, pemesanan, kamar, dan hotel yang terhubung panah rujukan), panel 3 tiga langkah perancangan, dan panel 4 batas jujur. Alt text:
+
+> Infografis empat panel. Panel pertama menunjukkan satu tabel yang mencatat hotel yang sama dengan dua alamat berbeda; panel kedua menunjukkan data yang dipisah ke tabel pelanggan, pemesanan, kamar, dan hotel yang saling terhubung dengan panah rujukan; panel ketiga berisi tiga langkah perancangan; dan panel keempat memuat batasan bahwa ini proyek kuliah yang diuji dengan data contoh.
+
+**Sumber evidence:** dokumen Tugas Besar IF2040 kelompok K01-G06 Milestone 1 sampai 3 serta DDL MariaDB/MySQL yang diuji dengan data contoh. Sumber ini disebut pada unggahan story, Format C, dan bagian bawah infografis.
+
+## Context-collapse, authority, dan reputation check
+
+Setiap format saya uji dengan pertanyaan: *jika potongan ini di-screenshot dan dibaca orang yang tidak tahu konteksnya, apakah isinya masih benar dan adil?*
+
+| Risiko | Pembaca yang terdampak | Penanganan |
+|---|---|---|
+| Proyek kelompok dipublikasikan tanpa sepengetahuan anggota lain | Anggota K01-G06 | Izin diminta sebelum publikasi (lihat percakapan di bawah) |
+| Pitch terbaca seolah menuduh aplikasi tertentu punya data berantakan | Publik umum, penyedia aplikasi | Tidak menyebut aplikasi atau merek apa pun; klaim dibatasi menjadi "salah satu penyebabnya bisa" |
+| Story di-screenshot tanpa konteks | Siapa pun yang menerima potongannya | Keterangan "proyek kuliah, sistem fiktif, data contoh, bukan sistem nyata" berada di dalam teks story itu sendiri |
+| Judul siaran pers "Mahasiswa STI ITB …" terbaca sebagai pengumuman resmi ITB | Calon mahasiswa, orang tua, pihak kampus | Isi siaran pers menyebut konteks mata kuliah dan kelompok, serta menyatakan BasdatTravel sebagai sistem fiktif |
+| Kontribusi kelompok terbaca sebagai pekerjaan pribadi | Anggota K01-G06 | Semua format publik memakai kata "kami"; bagian saya (kelompok data hotel) hanya disebut di LK dan portofolio ini |
+| Penyederhanaan terbaca keliru oleh orang yang paham basis data | Teman jurusan, asisten | Istilah "normalisasi" tetap disebut, batasannya disampaikan terbuka, dan ketepatannya diuji kepada pengamat IT |
+| Infografis tersebar tanpa caption | Siapa pun | Batasan ditempatkan di dalam gambar (panel 4), bukan hanya di caption |
+
+**Izin dari anggota kelompok, sebelum publikasi:**
+
+> **Saya:** "co aku mau pake proyek basdat kita (BasdatTravel) buat tugas kipp, disuruh jelasin proyek ke orang awam. ga nyebut data pribadi siapa-siapa, cuma konsep desain databasenya. gpp ga?"
+>
+> **O:** "amannn"
+
+Izin diminta kepada satu anggota, bukan seluruh kelompok. Pesannya membatasi apa yang dipublikasikan, yaitu konsep desain basis data tanpa data pribadi siapa pun, sehingga yang disetujui jelas cakupannya.
+
+## Response, feedback, dan correction
+
+Seluruh balasan di bawah disalin apa adanya. Formatnya serupa karena ketiga pengamat menjawab daftar pertanyaan yang sama: kejernihan esensi, kesan menakut-nakuti atau memaksa, relevansi analogi, dan kejujuran batas, masing-masing dengan skor 1–3.
+
+### Respons publik terhadap story
+
+| Penonton | Respons |
+|---|---|
+| 5 orang | Menonton story |
+| W | "waw" |
+| B | "tubes basdat yak" |
+
+Dua respons ini berbeda jenis. W bereaksi pada isi tanpa mengenal konteksnya, sedangkan B langsung mengenali asal proyeknya. Perbedaan ini menunjukkan bahwa satu unggahan dibaca oleh persons dengan context berbeda, sehingga saya menguji Format B kepada keduanya dengan pertanyaan yang disesuaikan.
+
+### Putaran 1: A menilai versi awal
+
+> **A:** "Nilai 3: Intinya langsung ketangkep dari awal baca, bahasanya ngalir dan nggak terlalu teknis.
+>
+> Nilai 3: Nggak ada kesan nakut-nakutin atau maksa sama sekali, penyampaiannya santai dan informatif.
+>
+> Nilai 3: Perumpamaannya pas dan nyambung banget sama kegiatan sehari-hari, jadi gampang ngebayanginnya.
+>
+> Nilai 2: Kekurangannya udah disebutin jujur di akhir, cuma penjelasannya agak singkat jadi masih agak penasaran dampaknya apa. Bagian yang bikin bingung: Secara keseluruhan udah aman banget, paling cuma di bagian istilah [sebutkan 1 istilah jika ada] yang agak mikir bentar, sisanya udah oke."
+
+**Sinyal lemah yang saya periksa:** balasan A memuat teks templat yang belum terisi, yaitu "[sebutkan 1 istilah jika ada]". Bagian itu tidak saya tafsirkan sendiri, tetapi saya tanyakan kembali kepada A. A menegaskan bahwa **tidak ada** istilah yang membingungkan.
+
+**Revisi 1:** setiap batasan ditambah satu kalimat dampak, misalnya "Akibatnya, halaman seperti riwayat pesanan perlu mengambil data dari beberapa tabel sekaligus dan bisa terasa lebih lambat."
+
+### Putaran 2: W dan B menilai revisi 1
+
+> **W:** "Nilai 3: Intinya langsung ketangkep banget, bahasanya santai jadi gampang dimengerti walau aku bukan anak teknik/kuliah di jurusan itu.
+>
+> Nilai 3: Nggak ada kesan nakut-nakutin atau maksa sama sekali, malah kayak lagi ngobrol santai biasa.
+>
+> Nilai 3: Perumpamaannya pas dan relate banget sama kegiatan sehari-hari, jadi langsung kebayang maksudnya.
+>
+> Nilai 2: Batasannya udah disebutin jujur, tapi tadi bagian dampaknya agak singkat jadi aku sempat penasaran dikit efek lanjutannya gimana."
+
+> **B:** "Nilai 3: Intinya langsung ketangkep banget. Buat ukuran penjelasan ke orang awam, alurnya udah pas dan nggak bertele-tele.
+>
+> Nilai 3: Nggak ada kesan nakut-nakutin atau maksa sama sekali, penyampaiannya objektif dan santai.
+>
+> Nilai 3: Perumpamaannya masuk akal dan relate banget sama keseharian, nggak dipaksain biar kelihatan canggih.
+>
+> Nilai 2: Batasannya udah disebutin jujur sih, cuma dampak teknis/efek lanjutannya agak terlalu singkat jadi orang awam mungkin belum ngeh risiko kalau batasan itu kejadian.
+>
+> Soal penyederhanaan (kacamata IT): Nggak ada yang salah atau nyesatin kok. Penyederhanaannya udah cukup akurat secara konsep—nggak overclaim kemampuan sistemnya, tapi tetep gampang dicerna sama orang non-IT. Aman banget!"
+
+**Diagnosis:** revisi 1 gagal menaikkan skor Kejujuran Batas. Dua pengamat baru, satu awam dan satu IT, memberi skor 2 dengan alasan yang sama dengan A. Kalimat "akibatnya…" ternyata masih abstrak: pembaca tahu ada dampak, tetapi belum bisa membayangkan kejadiannya. Kalimat B, "orang awam mungkin belum ngeh risiko kalau batasan itu kejadian", menunjukkan bahwa yang kurang adalah **skenario**, bukan sekadar kata "akibatnya".
+
+**Revisi 2:** setiap batasan ditulis ulang sebagai skenario konkret, yaitu apa yang terjadi, siapa yang terdampak, dan apa yang dibutuhkan untuk mengatasinya.
+
+| Batasan | Versi awal | Revisi 1 (gagal) | Revisi 2 (final) |
+|---|---|---|---|
+| Data contoh | "belum mengujinya dengan ribuan pengguna sekaligus" | "Akibatnya, kami belum tahu apakah rancangan ini tetap lancar ketika banyak orang memesan pada waktu yang sama." | "Bayangkan musim libur, ribuan orang membuka aplikasi bersamaan: halaman bisa jadi lambat atau gagal dimuat, dan kami belum punya bukti rancangan ini kuat menghadapinya. Untuk tahu jawabannya, perlu uji dengan data dan pengguna yang jauh lebih banyak." |
+| Penggabungan tabel | "penggabungan itu bisa membuat sistem lebih lambat" | "Akibatnya, halaman seperti riwayat pesanan perlu mengambil data dari beberapa tabel sekaligus dan bisa terasa lebih lambat." | "Untuk menampilkan satu riwayat pesanan, sistem perlu mengambil nama pelanggan, data kamar, dan alamat hotel dari tiga tabel lalu menyatukannya. Makin banyak data, makin berat prosesnya, jadi pengguna bisa menunggu lebih lama sebelum riwayatnya muncul." |
+| Kesalahan input | "Salah ketik tetap bisa terjadi" | "Kalau petugas salah mengetik alamat hotel, kesalahan itu tetap tersimpan; bedanya, perbaikannya cukup di satu baris." | "Kalau petugas salah ketik alamat hotel, semua pesanan yang merujuk hotel itu ikut menampilkan alamat yang salah, dan tamu bisa datang ke tempat yang keliru. Kelebihannya, perbaikannya cukup di satu baris." |
+| Pemesanan ganda | "membutuhkan aturan di aplikasinya" | "dua orang yang menekan tombol pesan pada detik yang sama juga masih bisa mendapatkan kamar yang sama." | "Kalau dua orang menekan 'pesan' untuk kamar yang sama di detik yang sama, tanpa aturan tambahan di aplikasi keduanya bisa sama-sama dapat konfirmasi, dan salah satunya kecewa saat tiba di hotel." |
+
+Revisi 2 juga memuat kejujuran yang sebelumnya tidak ada: rancangan "satu fakta, satu tempat" justru membuat satu salah ketik ikut tampil di semua pesanan yang merujuknya. Kelebihan desain dan risikonya ternyata berasal dari sifat yang sama, dan hal itu kini disampaikan terbuka.
+
+### Putaran 3: B menilai revisi 2
+
+> **B:** "Batasannya jujur banget dan dampaknya sekarang udah jauh lebih jelas. Poin soal overhead `JOIN` antar-tabel (sampai alasan denormalization buat kecepatan), skenario concurrency (double booking), sama efek salah input di tabel master udah ke-cover semua dengan bahasa yang gampang dibayangin. Akurat secara konsep dan udah pas banget buat portofolio!"
+
+Saat ditanya skornya, B menyatakan nilainya 3.
+
+| Dimensi | A (versi awal) | W (revisi 1) | B (revisi 1) | B (revisi 2) |
+|---|---:|---:|---:|---:|
+| Kejernihan Esensi | 3 | 3 | 3 | — |
+| Kemerdekaan Audien | 3 | 3 | 3 | — |
+| Kelenturan Analogi | 3 | 3 | 3 | — |
+| Kejujuran Batas | 2 | 2 | 2 | **3** |
+
+B menerjemahkan kembali skenario saya ke istilah teknis yang tepat (*JOIN overhead*, *denormalization*, *concurrency*, salah input di tabel master). Hal ini menjadi bukti bahwa penyederhanaan tidak mendistorsi konsep aslinya: orang yang paham dapat menelusurinya kembali ke istilah yang benar.
+
+## Evidence, AI, dan feedback
+
+- Satu gagasan teknis dikemas ke dalam empat format dengan panjang dan medium berbeda: pitch 40 kata (batas 45), naskah 3 menit, siaran pers 198 kata (target 200), dan rancangan infografis empat panel dengan alt text.
+- Proyek kelompok dipublikasikan setelah izin dari anggota kelompok, dengan cakupan yang dibatasi pada konsep desain tanpa data pribadi.
+- Pitch diunggah ke story WhatsApp dan ditonton 5 orang; 2 di antaranya membalas dan berlanjut menjadi penilaian lengkap.
+- Artefak dinilai oleh tiga pengamat dengan context berbeda: satu tidak terlibat proyek, satu non-IT, dan satu mahasiswa IT yang sekaligus menguji ketepatan teknis.
+- Teks templat yang belum terisi pada balasan pengamat diklarifikasi langsung kepadanya, bukan ditafsirkan sepihak.
+- Revisi pertama yang gagal tidak disembunyikan; kegagalannya didiagnosis dari pola respons tiga pengamat, lalu diperbaiki dengan pendekatan berbeda hingga skor Kejujuran Batas naik dari 2 menjadi 3.
+- Keterbatasan: revisi 2 baru dinilai ulang oleh pengamat IT (B), belum oleh pengamat non-IT, padahal sasaran utamanya adalah publik awam. Format C dan Format D belum dinilai pengamat. Reach story kecil (5 penonton) dan tidak mewakili publik luas. Latar belakang A hanya diketahui sebagai orang yang tidak terlibat dalam proyek. Izin diminta kepada satu anggota kelompok, bukan seluruh anggota.
+- AI (Claude) digunakan untuk menyusun draf awal keempat format, tabel detoks jargon, alt text, teks unggahan, pesan permintaan penilaian, kedua revisi batasan, dan merapikan laporan ini. Instruksi penting yang saya berikan: memakai BasdatTravel sebagai gagasan, menyertakan batasan jujur di setiap format, dan tidak membuat klaim yang melebihi apa yang dikerjakan kelompok. Saya memeriksa nama entitas (pelanggan, hotel, kamar, pemesanan) terhadap ERD kelompok, meminta izin kepada anggota kelompok, mengunggah story, mengirim artefak dan mengumpulkan seluruh respons pengamat, serta mengklarifikasi balasan yang belum lengkap. AI tidak digunakan untuk membuat respons pengamat, skor, jumlah penonton, maupun hasil yang belum terjadi; seluruhnya berasal dari percakapan asli.
+- Next practice: menguji batasan dalam bentuk skenario sejak draf pertama, lalu memastikan putaran uji terakhir selalu melibatkan publik sasaran utama (non-IT), bukan hanya pengamat yang paling paham topiknya.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Public character dinyatakan sebagai mahasiswa, bukan juru bicara kampus; pembaca dibedakan menurut context (awam, non-IT, IT, anggota kelompok, penonton story) dan pertanyaan uji disesuaikan, termasuk pertanyaan ketepatan khusus untuk pengamat IT |
+| Objective & State | 4 | TAIDA map disertai bukti teramati di setiap tahap; state tiap pengamat dicatat per putaran; reach tidak disamakan dengan impact, dan ketidakpastian (revisi belum diuji ke non-IT) dinyatakan terbuka |
+| Repertoire, Language & AI | 3 | Empat format, jargon diterjemahkan dan diverifikasi ketepatannya oleh pengamat IT, klaim dibatasi; namun draf awal hingga revisi sebagian besar disusun AI, serta Format C dan D belum diuji |
+| Response & Adaptation | 4 | Sinyal lemah (teks templat) diklarifikasi; revisi 1 yang gagal didiagnosis dari pola tiga pengamat dan diganti pendekatan berbeda; perubahan skor 2 → 3 terdokumentasi lintas tiga putaran |
+| Agreement, Action & Relationship | 4 | Authority dijaga melalui izin anggota kelompok sebelum publikasi; kontribusi kelompok tidak diklaim pribadi; risiko context collapse diperiksa per pembaca; perbaikan diuji ulang, dan sisa celah ditetapkan sebagai langkah berikutnya |
+
+**Total: 19/20 — Lanjut.**
