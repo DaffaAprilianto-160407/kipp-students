@@ -19,7 +19,7 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
     4.  **Pemilik kos** (Peran Pemangku Kepentingan C: pengelola kos dan pihak yang paling dekat dengan lingkungan sekitar)
     5.  **Penghuni rumah sumber suara** (Peran Pemangku Kepentingan D: tetangga yang memutar musik, identitas dan rumahnya belum diketahui, tidak hadir dalam deliberasi)
 
-**Catatan peran dan modalitas:** kasus ini nyata, bukan simulasi bermain peran. Saya memegang dua peran sekaligus, yaitu fasilitator dan pihak yang terdampak, sehingga saya tidak netral; hal ini saya akui sejak awal dan saya imbangi dengan memisahkan apa yang saya alami dari keterangan pihak lain. Deliberasi berlangsung melalui percakapan teks satu per satu dengan teman kos dan pemilik kos, bukan rapat bersama. Grup WA kos belum menjadi sumber keterangan dalam lembar kerja ini. Penghuni rumah sumber suara belum dapat dilibatkan karena rumahnya sendiri belum diketahui.
+**Catatan peran dan modalitas:** kasus ini nyata, bukan simulasi bermain peran. Saya memegang dua peran sekaligus, yaitu fasilitator dan pihak yang terdampak, sehingga saya tidak netral; hal ini saya akui sejak awal dan saya imbangi dengan memisahkan apa yang saya alami dari keterangan pihak lain. Deliberasi berlangsung dalam dua putaran melalui percakapan teks, bukan rapat bersama. Putaran pertama dengan teman kos dan pemilik kos; putaran kedua (5 Desember 2026) melalui grup WA kos kepada penghuni lain, serta permintaan persetujuan pilot kepada teman kos dan pemilik kos. Penghuni rumah sumber suara belum dapat dilibatkan karena rumahnya sendiri belum diketahui.
 
 ---
 
@@ -32,7 +32,16 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
 | **Pihak C:**<br>Pemilik kos | Tidak menyatakan posisi; menjawab sebatas yang ia ketahui | Menurut keterangannya, belum pernah ada penghuni yang komplain soal suara musik, dan ia kurang tahu persis rumah mana yang memutar musik. | *Dugaan saya, bukan keterangannya:* masalah ini belum terasa sebagai masalah karena belum pernah ada laporan. | Kos tetap tenang dan penghuni betah; hubungan baik dengan tetangga sekitar yang harus dijaga untuk jangka panjang. |
 | **Pihak D:**<br>Penghuni rumah sumber suara (belum teridentifikasi) | *Tidak diketahui; belum pernah diajak bicara.* | Satu-satunya fakta: ada suara musik dari arah rumah di sekitar kos. Rumah mana, siapa pemutarnya, dan apakah mereka tahu suaranya terdengar, semuanya belum diketahui. | *Dugaan saya, bukan keterangannya:* kemungkinan mereka merasa wajar memutar musik di rumah sendiri dan tidak menyadari suaranya terdengar sampai ke kamar kos. | *Dugaan dari peran:* kebebasan beraktivitas dan mencari hiburan di rumah sendiri. |
 
+**Pemangku kepentingan tambahan dari putaran kedua (grup WA kos):**
+
+| Penghuni | Fakta Objektif (menurut keterangannya) | Interpretasi Subjektif | Nilai / Kebutuhan |
+| :--- | :--- | :--- | :--- |
+| S | Musik terdengar "lumayan jelas", sekitar pukul 08.00 sampai siang | *"Kirain cuma aku doang yang denger."* | Ketenangan di kamar sendiri |
+| K | Tidak terdengar apa pun | Menduga karena kamarnya "agak masuk ke dalam" | Tidak terdampak |
+
 **Temuan dari pemetaan:** perbedaan terbesar justru ada di lapisan **fakta**, bukan nilai. Saya mendengar musik pada **pagi** hari, sedangkan teman kos mendengarnya pada **sore sampai malam**. Belum diketahui apakah ini satu sumber yang sama dengan jam berbeda, atau dua sumber berbeda yang terdengar dari dua sisi kos. Pemilik kos juga tidak tahu rumah mana sumbernya. Karena fakta paling dasar, yaitu siapa dan kapan, belum disepakati, menyampaikan keberatan kepada siapa pun saat ini berisiko menuduh rumah yang salah.
+
+Putaran kedua mempertajam temuan ini. Dua penghuni (saya dan S) mendengar suara pada pagi hari, satu (T) pada malam hari, dan satu (K) tidak mendengar apa pun. Suara tampaknya bergantung pada posisi kamar, tetapi rumah sumbernya tetap belum dapat ditentukan tanpa catatan arah. Kalimat S juga menunjukkan bahwa belum adanya komplain ke pemilik kos tidak berarti penghuni tidak terganggu: setiap orang mengira hanya dirinya yang mendengar.
 
 ---
 
@@ -71,17 +80,37 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
 >
 > **Pemilik kos:** "Sejauh ini sih belum pernah ada yang komplain soal itu, Dek. Kalau rumah yang mana, Bapak/Ibu juga kurang tahu persisnya sebelah mana yang muter musik."
 
+**Putaran kedua, grup WA kos (5 Desember 2026):**
+
+> **Saya:** "Halo teman-teman, mau tanya dong, ada yang sering denger suara musik dari rumah sekitar kos nggak di kamarnya? Biasanya kedengeran jam berapa ya? Lagi coba aku catet jadwalnya biar tahu asalnya dari mana, tenang aja bukan mau ribut kok. Kalau kurang nyaman jawab di sini bisa japri aku aja, atau kalau nggak kedengeran sama sekali boleh kabarin juga ya"
+>
+> **S:** "Di kamarku kedengeran lumayan jelas nih, biasanya pagi sekitar jam 8-an sampai siang gitu. Kirain cuma aku doang yang denger."
+>
+> **K:** "Kalau di kamarku sih aman-aman aja nggak kedengeran apa-apa, mungkin karena posisi kamarku agak masuk ke dalam kali ya."
+
+**Putaran kedua, persetujuan pilot:**
+
+> **Saya (ke T):** "Kemarin kamu bilang musiknya kedengeran pas sore–malem ya, kalau di kamarku malah pas pagi. Rencananya aku mau nyatet jadwal musiknya selama 2 minggu (7–20 Des) biar ketahuan asalnya dari rumah mana. Kamu mau ikutan nyatet dari kamarmu nggak? Cukup catat jam mulai, selesai, sama perkiraan arah suaranya aja. Kalau lagi sibuk nggak apa-apa banget kok"
+>
+> **T:** "Gas, boleh! Tapi maaf ya kalau semisal ada satu-dua hari yang kelewat kecatet pas aku lagi nggak di kos atau ketiduran. Selebihnya pasti aku bantu catetin jam sama arahnya dari kamarku."
+
+> **Saya (ke pemilik kos):** "Permisi Pak/Bu, selama 2 minggu ke depan (7–20 Desember) saya mau coba catat jadwal dan arah suara musiknya dulu supaya sumbernya pasti, tanpa menuduh atau mendatangi warga sekitar. Nanti tanggal 21 Desember ringkasannya saya sampaikan ke Bapak/Ibu untuk dipertimbangkan, apakah sekiranya Bapak/Ibu bersedia membantu menegur tetangga tersebut. Kalau tidak memungkinkan juga tidak masalah, Pak/Bu."
+>
+> **Pemilik kos:** "Oh boleh, silakan dicatat saja dulu, Dek. Yang penting jangan sampai ribut atau mendatangi langsung ya. Nanti tanggal 21 sampaikan saja ke Bapak/Ibu, nanti kita bicarakan lagi enaknya bagaimana."
+
+Kata "menegur" dalam pesan saya lebih keras daripada rancangan awal. Pemilik kos tidak mengiyakannya, melainkan menggantinya dengan "nanti kita bicarakan lagi enaknya bagaimana" dan menambahkan syarat tidak ribut serta tidak mendatangi langsung. Cara menyampaikan kepada tetangga karena itu tetap menjadi keputusan pemilik kos.
+
 ### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
 *   *Siapa pemangku kepentingan yang paling dominan di awal?* Saya sendiri. Sebelum bertanya, seluruh gambaran masalah hanya berasal dari pengalaman saya: musik pagi hari dari "tetangga sebelah". Pertanyaan pertama saya kepada teman kos bahkan masih memakai istilah "tetangga sebelah", seolah sumbernya sudah pasti.
-*   *Siapa pemangku kepentingan yang paling pasif/diam?* Penghuni rumah sumber suara, yang sama sekali tidak terwakili karena rumahnya belum diketahui. Selain itu, penghuni kos lain yang belum pernah ditanya; menurut pemilik kos belum pernah ada yang komplain, tetapi belum ada komplain tidak sama dengan tidak terganggu.
+*   *Siapa pemangku kepentingan yang paling pasif/diam?* Penghuni rumah sumber suara, yang sama sekali tidak terwakili karena rumahnya belum diketahui. Selain itu, penghuni kos lain yang belum pernah ditanya; menurut pemilik kos belum pernah ada yang komplain, tetapi belum ada komplain tidak sama dengan tidak terganggu. Pada putaran kedua, dugaan ini terbukti: S terganggu tetapi mengira hanya dirinya yang mendengar.
 *   *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-    Pertama, saya tidak bertanya "kamu setuju nggak kalau kita protes", melainkan menanyakan pengalaman teman kos secara terbuka, yaitu jam berapa suaranya terdengar di kamarnya. Cara ini memunculkan fakta yang tidak saya ketahui: ia mendengarnya pada sore sampai malam, bukan pagi. Kedua, saya menanyakan kepada pemilik kos apakah pernah ada komplain, bukan langsung mengadu, sehingga ia dapat menjawab tanpa merasa ditekan untuk bertindak. Ketiga, untuk penghuni kos lain yang belum bersuara, saya merencanakan pertanyaan terbuka di grup WA kos disertai pilihan menjawab lewat pesan pribadi, karena tidak semua orang nyaman mengeluh di depan grup. Keempat, untuk penghuni rumah sumber suara, saya memilih **tidak** mendatangi siapa pun sebelum rumahnya diketahui pasti, agar mereka tidak menjadi sasaran tuduhan sebelum memiliki kesempatan didengar.
+    Pertama, saya tidak bertanya "kamu setuju nggak kalau kita protes", melainkan menanyakan pengalaman teman kos secara terbuka, yaitu jam berapa suaranya terdengar di kamarnya. Cara ini memunculkan fakta yang tidak saya ketahui: ia mendengarnya pada sore sampai malam, bukan pagi. Kedua, saya menanyakan kepada pemilik kos apakah pernah ada komplain, bukan langsung mengadu, sehingga ia dapat menjawab tanpa merasa ditekan untuk bertindak. Ketiga, untuk penghuni kos lain yang belum bersuara, saya mengirim pertanyaan terbuka di grup WA kos dengan tiga jalan menjawab: di grup, lewat pesan pribadi, atau menyatakan tidak mendengar apa pun. Dua penghuni menjawab dengan keterangan yang berlawanan (S terganggu, K tidak), sehingga pertanyaan ini tidak hanya mengumpulkan keluhan. Penghuni yang tidak menjawab tidak saya hitung sebagai setuju maupun tidak terganggu. Keempat, untuk penghuni rumah sumber suara, saya memilih **tidak** mendatangi siapa pun sebelum rumahnya diketahui pasti, agar mereka tidak menjadi sasaran tuduhan sebelum memiliki kesempatan didengar.
 
 ---
 
 ## FASE 4: MERANCANG KESEPAKATAN PILOT (PILOT AGREEMENT) UNTUK BELAJAR
 
-**Status:** pilot ini **dirancang dan diusulkan**, belum disetujui oleh semua pihak. Teman kos dan pemilik kos belum menyatakan persetujuan atas rancangan ini, dan penghuni rumah sumber suara belum dilibatkan.
+**Status:** pilot ini **disetujui** oleh teman kos dan pemilik kos pada 5 Desember 2026, masing-masing dengan syaratnya sendiri, dan pertanyaan kepada penghuni kos lain sudah dijalankan. Penghuni rumah sumber suara belum dilibatkan, sesuai rancangan.
 
 ### **Formulir Desain Kesepakatan Pilot Komunitas:**
 
@@ -93,9 +122,9 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
 
 | Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **Pihak A:** Saya (penghuni kamar di sisi rumah tetangga) | Mencatat setiap kali musik terdengar: jam mulai, jam selesai, perkiraan arah sumber, dan apakah mengganggu belajar atau tidur. Mengajukan pertanyaan terbuka di grup WA kos, dengan pilihan menjawab lewat pesan pribadi. | Catatan setiap hari selama 7–20 Desember 2026; pertanyaan grup dikirim paling lambat Selasa, 8 Desember 2026 | Catatan harian tersedia untuk 14 hari, termasuk hari ketika musik tidak terdengar. Pertanyaan grup terkirim, dan jumlah penghuni yang menjawab tercatat apa adanya. |
-| **Pihak B:** T (teman kos sisi seberang) | Mencatat jam mulai, jam selesai, dan perkiraan arah sumber dari kamarnya, dengan format yang sama | 7–20 Desember 2026 | Catatan dari sisi seberang tersedia sehingga dapat dibandingkan dengan catatan Pihak A. *Belum disetujui T.* |
-| **Pihak C:** Pemilik kos | Menerima ringkasan catatan dan menimbang apakah bersedia menjadi perantara menyampaikan keberatan kepada rumah sumber suara | Setelah ringkasan diserahkan pada pertemuan evaluasi, 21 Desember 2026 | Pemilik kos menyatakan bersedia atau tidak bersedia menjadi perantara. Keputusan itu sepenuhnya miliknya. *Belum disetujui pemilik kos.* |
+| **Pihak A:** Saya (penghuni kamar di sisi rumah tetangga) | Mencatat setiap kali musik terdengar: jam mulai, jam selesai, perkiraan arah sumber, dan apakah mengganggu belajar atau tidur. Mengajukan pertanyaan terbuka di grup WA kos, dengan pilihan menjawab lewat pesan pribadi. Mencatat posisi kamar S dan menanyakan kesediaannya ikut mencatat. | Catatan setiap hari selama 7–20 Desember 2026; pertanyaan grup **sudah dikirim 5 Desember 2026**; posisi kamar S sebelum 7 Desember 2026 | Catatan harian tersedia untuk 14 hari, termasuk hari ketika musik tidak terdengar. Pertanyaan grup terjawab oleh 2 penghuni (S terdengar, K tidak terdengar). |
+| **Pihak B:** T (teman kos sisi seberang) | Mencatat jam mulai, jam selesai, dan perkiraan arah sumber dari kamarnya, dengan format yang sama | 7–20 Desember 2026 | Catatan dari sisi seberang tersedia sehingga dapat dibandingkan dengan catatan Pihak A; hari ketika T tidak di kos atau tertidur ditandai "tidak tercatat", bukan "tidak terdengar". **Disetujui T.** |
+| **Pihak C:** Pemilik kos | Menerima ringkasan catatan dan membicarakan cara menyampaikan kepada rumah sumber suara | 21 Desember 2026 | Pemilik kos menyatakan cara yang ia pilih, atau memutuskan tidak menyampaikan. Keputusan itu sepenuhnya miliknya. **Disetujui pemilik kos**, dengan syarat tidak ribut dan tidak mendatangi langsung. |
 | **Pihak D:** Penghuni rumah sumber suara | Tidak ada tindakan yang dibebankan selama pilot. Mereka baru diajak bicara setelah rumahnya diketahui pasti dan pemilik kos setuju menjadi perantara. | Paling cepat setelah evaluasi 21 Desember 2026 | Tidak ada rumah yang didatangi atau dituduh selama pilot berlangsung. |
 
 **Ukuran keberhasilan pilot secara keseluruhan:** pada akhir 14 hari, catatan dari dua sisi kos cukup untuk menjawab tiga pertanyaan fakta: (1) apakah sumbernya satu rumah atau lebih, (2) pada jam berapa saja suara terdengar, dan (3) seberapa sering suara melewati pukul 22.00. Pilot dinilai berhasil sebagai wadah belajar meskipun hasilnya menunjukkan gangguan jarang terjadi; hasil seperti itu justru mencegah keberatan yang berlebihan.
@@ -104,21 +133,21 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
     *   *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
         Pertama, menuduh rumah yang salah, karena pemilik kos sendiri tidak tahu sumbernya. Kedua, merusak hubungan pemilik kos dengan tetangganya, yang tetap bertetangga jauh setelah penghuni kos pindah. Ketiga, penghuni kos lain merasa ditekan untuk ikut mengeluh di grup, atau sebaliknya merasa dicap tukang komplain.
     *   *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-        Jika catatan dua sisi kos menunjukkan arah sumber yang tidak konsisten, tidak ada rumah yang didekati dan pengumpulan fakta diperpanjang. Jika suara kembali terdengar lewat tengah malam lebih dari satu kali dalam seminggu, pembicaraan dengan pemilik kos dimajukan tanpa menunggu akhir pilot. Jika ada penghuni yang merasa tidak nyaman dengan pertanyaan di grup, pertanyaan itu dihentikan dan dilanjutkan hanya melalui pesan pribadi. Pelaporan ke RT tidak dilakukan tanpa persetujuan pemilik kos.
+        Jika catatan dua sisi kos menunjukkan arah sumber yang tidak konsisten, tidak ada rumah yang didekati dan pengumpulan fakta diperpanjang. Jika suara kembali terdengar lewat tengah malam lebih dari satu kali dalam seminggu, pembicaraan dengan pemilik kos dimajukan tanpa menunggu akhir pilot. Jika ada penghuni yang merasa tidak nyaman dengan pertanyaan di grup, pertanyaan itu dihentikan dan dilanjutkan hanya melalui pesan pribadi. Pelaporan ke RT tidak dilakukan tanpa persetujuan pemilik kos. Syarat pemilik kos, "jangan sampai ribut atau mendatangi langsung", berlaku sepanjang pilot.
 5.  **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-    *   Hari/Tanggal: **Senin, 21 Desember 2026** Waktu & Tempat: **Malam hari, di kos, bersama T dan pemilik kos (usulan; waktu menyesuaikan kesediaan pemilik kos)**
+    *   Hari/Tanggal: **Senin, 21 Desember 2026** Waktu & Tempat: **Di kos, bersama T dan pemilik kos; tanggal disetujui pemilik kos, jam menyesuaikan kesediaannya**
 
 ---
 
 ## FASE 5: EVALUASI JALUR GANDA (DUAL-TRACK EVALUATION)
 
 ### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
-*   [x] **Skor: 3 / 5**
-*   *Justifikasi Bukti:* Rancangan pilot realistis dan terukur: memiliki batas waktu 14 hari, penanggung jawab per pihak, tenggat, ukuran selesai, dan tombol darurat yang konkret. Rancangan ini juga menyasar akar masalah yang ditemukan lewat deliberasi, yaitu fakta paling dasar yang belum jelas: sumber suara belum diketahui, dan dua penghuni mendengarnya pada jam yang berbeda. Skor tidak lebih tinggi karena tiga alasan. Rancangan belum disetujui teman kos maupun pemilik kos. Penghuni rumah sumber suara belum terlibat sama sekali. Selain itu, pilot ini baru menyelesaikan tahap memastikan fakta, belum menghasilkan kesepakatan pengurangan suara.
+*   [x] **Skor: 4 / 5**
+*   *Justifikasi Bukti:* Rancangan pilot realistis dan terukur: memiliki batas waktu 14 hari, penanggung jawab per pihak, tenggat, ukuran selesai, dan tombol darurat yang konkret. Rancangan ini juga menyasar akar masalah yang ditemukan lewat deliberasi, yaitu fakta paling dasar yang belum jelas: sumber suara belum diketahui, dan dua penghuni mendengarnya pada jam yang berbeda. Rancangan sudah disetujui teman kos dan pemilik kos, dan syarat keduanya dimasukkan ke dalam kesepakatan. Skor tidak penuh karena pelaksanaan baru dimulai 7 Desember 2026, penghuni rumah sumber suara belum terlibat, dan pilot ini baru menyelesaikan tahap memastikan fakta, belum menghasilkan kesepakatan pengurangan suara.
 
 ### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
 *   [x] **Skor: 4 / 5**
-*   *Justifikasi Bukti:* Tidak ada pihak yang dituduh, dipaksa, atau dipermalukan. Teman kos ditanya tentang pengalamannya sendiri, bukan diajak protes, sehingga ia menyampaikan fakta yang berbeda dari pengalaman saya tanpa merasa membantah. Pemilik kos ditanya apakah pernah ada komplain, bukan didesak untuk menegur tetangganya, sehingga ia dapat menjawab "kurang tahu" tanpa kehilangan muka. Rumah sumber suara tidak didatangi sebelum faktanya pasti, sehingga tidak ada tetangga yang menjadi sasaran tuduhan keliru. Skor tidak penuh karena kesiapan bekerja sama di masa depan baru teruji pada dua pihak. Suara penghuni rumah sumber suara dan penghuni kos lain belum terdengar sama sekali.
+*   *Justifikasi Bukti:* Tidak ada pihak yang dituduh, dipaksa, atau dipermalukan. Teman kos ditanya tentang pengalamannya sendiri, bukan diajak protes, sehingga ia menyampaikan fakta yang berbeda dari pengalaman saya tanpa merasa membantah. Pemilik kos ditanya apakah pernah ada komplain, bukan didesak untuk menegur tetangganya, sehingga ia dapat menjawab "kurang tahu" tanpa kehilangan muka. Rumah sumber suara tidak didatangi sebelum faktanya pasti, sehingga tidak ada tetangga yang menjadi sasaran tuduhan keliru. Kesiapan bekerja sama kini teruji: teman kos dan pemilik kos bersedia ikut serta, dan dua penghuni lain menjawab pertanyaan grup. Skor tidak penuh karena suara penghuni rumah sumber suara belum terdengar sama sekali.
 
 ---
 
@@ -126,7 +155,7 @@ Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
 
 *   *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **Ya**
 *   *Jika Ya, apa peran AI dalam membantu kelompok Anda?*
-    AI membantu menyusun rumusan pertanyaan kepada teman kos dan pemilik kos, memetakan lapisan fakta, interpretasi, dan nilai dari jawaban mereka, menyarankan alternatif kalimat reframing, menyusun kerangka formulir pilot, serta merapikan bahasa lembar kerja ini. Jawaban teman kos dan pemilik kos dicantumkan sebagaimana yang mereka kirim, tanpa diubah.
+    AI membantu menyusun rumusan pertanyaan kepada teman kos dan pemilik kos, memetakan lapisan fakta, interpretasi, dan nilai dari jawaban mereka, menyarankan alternatif kalimat reframing, menyusun kerangka formulir pilot, serta merapikan bahasa lembar kerja ini. Pada putaran kedua, AI hanya memberi arah isi pesan; pesan kepada teman kos, pemilik kos, dan grup WA kos saya tulis sendiri. Seluruh jawaban dicantumkan sebagaimana yang dikirim, tanpa diubah.
 *   *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
     Rumusan yang menyebut "tetangga sebelah" seolah pelakunya sudah pasti diganti menjadi "penghuni rumah sumber suara yang belum teridentifikasi", setelah pemilik kos menyatakan tidak tahu rumah yang mana. Langkah yang langsung mengarah pada menegur tetangga atau melapor ke RT tidak dipakai pada tahap ini, karena dalam konteks riil kos ini sumber suaranya belum diketahui dan hubungan pemilik kos dengan tetangganya harus dijaga. Kepentingan pemilik kos dan penghuni rumah sumber suara yang disusun dari dugaan diberi label "dugaan saya", agar tidak terbaca sebagai keterangan mereka.
 
