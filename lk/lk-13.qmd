@@ -5,9 +5,9 @@ title: "Lembar Kerja Bab 13"
 # Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
 ## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
 
-### **Nama Kelompok:** ____________________  
-### **Anggota Kelompok:** ___________________  
-### **Tanggal & Sesi Kelas:** ______________  
+### **Nama Kelompok:** Individu  
+### **Anggota Kelompok:** Muhammad Daffa Aprilianto (18225043)  
+### **Tanggal & Sesi Kelas:** 5 Desember 2026  
 
 ---
 
@@ -24,19 +24,17 @@ Sebelum menyebarkan pesan ke publik luas, Anda harus mengidentifikasi "harta kar
 
 ### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
 *(Contoh: Arsitektur basis data terdistribusi dengan enkripsi end-to-end, metode pertanian permakultur untuk lahan kritis, atau algoritma penjadwalan bus listrik).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Perancangan basis data relasional yang ternormalisasi untuk sistem pemesanan perjalanan **BasdatTravel**, proyek Tugas Besar IF2040 Pemodelan Basis Data (kelompok K01-G06). Bagian yang saya rancang adalah kelompok data hotel.
 
 ### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
 *(Tuliskan penjelasan asli yang biasa Anda gunakan dalam laporan teknis atau makalah ilmiah).*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Sistem BasdatTravel dimodelkan dengan *Entity-Relationship Diagram* (ERD) yang memuat entitas kuat, entitas lemah, atribut, serta *relationship* dengan kardinalitas dan partisipasi tertentu. ERD tersebut dipetakan ke skema relasional; setiap relasi memiliki *primary key*, dan *foreign key* digunakan untuk menjaga integritas referensial antarrelasi. Skema relasional kemudian dianalisis menggunakan *functional dependency* dan dinormalisasi untuk menghilangkan redundansi serta anomali *insert*, *update*, dan *delete*. Hasil akhirnya diimplementasikan sebagai DDL pada MariaDB/MySQL dan diuji dengan data *dummy*.
 
 ### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
 *(Jika semua istilah rumit di atas dibuang, fakta atau manfaat mendasar apa yang sebenarnya wajib dipahami oleh publik?)*
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> Data perjalanan (pelanggan, hotel, kamar, dan pemesanan) disusun agar **setiap fakta hanya dicatat satu kali di tempat yang tepat** dan saling terhubung dengan aturan yang jelas. Hasilnya, data tidak dobel, tidak saling bertentangan, dan tidak ikut hilang ketika data lain diubah atau dihapus.
+>
+> **Batas yang wajib ikut tersampaikan:** ini rancangan proyek kuliah yang diuji dengan data *dummy* dan belum dipakai sistem nyata. Struktur data yang rapi juga tidak otomatis membuat aplikasi bebas *bug*, cepat, atau kebal dari salah input manusia.
 
 ---
 
@@ -46,10 +44,12 @@ Mari bersihkan penjelasan Anda dari kata-kata yang memisahkan Anda dengan penden
 
 | No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
 |----|----------------------------------------|----------------------------------------------------|
-| 1  | *Contoh: Enkripsi End-to-End*          | *Penyegelan pesan digital yang hanya bisa dibuka oleh pengirim dan penerima* |
-| 2  |                                        |                                                    |
-| 3  |                                        |                                                    |
-| 4  |                                        |                                                    |
+| 1  | *Entity-Relationship Diagram (ERD)*    | Denah data: gambar yang menunjukkan data apa saja yang disimpan dan bagaimana saling berhubungan, seperti denah rumah sebelum rumahnya dibangun |
+| 2  | *Primary key* dan *foreign key*        | Nomor identitas unik untuk setiap data (seperti NIK), dan "rujukan" ke data lain (seperti menulis NIK di formulir alih-alih menyalin seluruh isi KTP) |
+| 3  | Normalisasi                            | Merapikan data agar satu fakta hanya dicatat di satu tempat, seperti menyimpan satu kontak sekali di HP, bukan menyalinnya ke banyak catatan |
+| 4  | Anomali *insert*, *update*, *delete*   | Kekacauan data akibat salinan ganda: data jadi saling bertentangan setelah diubah, atau informasi penting ikut hilang ketika satu catatan dihapus |
+
+**Langkah Uji:** terjemahan di atas diuji kepada rekan non-IT pada Fase 4. Hasilnya dicatat di tabel penilaian rekan sejawat.
 
 ---
 
@@ -65,11 +65,9 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Observasi Realitas $\rightarrow$ Kemungkinan Hasil $\rightarrow$ Periksa Ketertarikan**.
 
 > **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
-> " ________________________________________________________________________________________
->   ________________________________________________________________________________________
->   ________________________________________________________________________________________ "
+> "Pernah data pesananmu tercatat dua kali, atau alamat hotelnya beda di dua tempat? Salah satu penyebabnya bisa ada di cara data disusun. Di proyek kuliah, kami merancang basis data perjalanan yang mencatat setiap fakta sekali saja. Mau lihat cara kerjanya?"
 >   
-> *Jumlah Kata:* _____ kata.
+> *Jumlah Kata:* 40 kata.
 
 ---
 
@@ -79,12 +77,30 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Formula:** **Analogi Sederhana $\rightarrow$ Mekanisme Kerja $\rightarrow$ Batasan Jujur (Risiko/Keterbatasan)**.
 
 > **Naskah Penjelasan 3 Menit Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+>
+> **[Analogi Sederhana]**
+> Bayangkan resepsionis hotel yang mencatat semua pesanan di satu buku besar. Setiap ada pesanan, ia menulis ulang nama tamu, nomor HP tamu, nama hotel, dan alamat hotel di baris baru. Kelihatannya praktis. Masalahnya muncul ketika hotel itu pindah alamat: sang resepsionis harus mengganti alamat di ratusan baris. Kalau satu baris saja terlewat, buku itu punya dua alamat berbeda untuk hotel yang sama, dan tidak ada yang tahu mana yang benar.
+>
+> **[Mekanisme Kerja]**
+> Basis data BasdatTravel menghindari masalah itu dengan tiga langkah.
+>
+> Pertama, kami membuat **denah data**. Sebelum membangun apa pun, kami menggambar data apa saja yang perlu disimpan, misalnya pelanggan, hotel, kamar, dan pemesanan, serta hubungan antarkeduanya. Contohnya: satu hotel punya banyak kamar, dan satu pelanggan bisa melakukan banyak pemesanan.
+>
+> Kedua, setiap kelompok data mendapat **tabel sendiri**, dan setiap baris diberi **nomor identitas unik**, mirip NIK. Tabel pemesanan tidak menyalin alamat hotel. Tabel itu cukup menulis nomor identitas hotelnya sebagai **rujukan**.
+>
+> | Sebelum dirapikan (satu tabel besar) | Sesudah dirapikan (tabel terpisah) |
+> |---|---|
+> | Setiap baris pesanan menyalin nama dan alamat hotel | Tabel *Hotel*: alamat hotel dicatat **satu kali** |
+> | Alamat hotel muncul berulang di ratusan baris | Tabel *Pemesanan*: hanya menyimpan **nomor identitas hotel** |
+> | Ganti alamat = ganti ratusan baris | Ganti alamat = ganti **satu baris** |
+> | Hapus pesanan terakhir = info hotel ikut hilang | Hapus pesanan = data hotel **tetap ada** |
+>
+> Ketiga, kami **memeriksa ulang** setiap tabel: adakah fakta yang masih tercatat di dua tempat? Kalau ada, tabelnya dipecah lagi. Proses merapikan ini disebut normalisasi. Rancangan akhirnya kami bangun di MariaDB/MySQL dan kami coba isi dengan data contoh.
+>
+> **[Batasan Jujur]**
+> Ada tiga hal yang perlu saya sampaikan terus terang. Pertama, ini proyek kuliah. Kami mengujinya dengan data contoh, bukan data pelanggan sungguhan, dan belum mengujinya dengan ribuan pengguna sekaligus. Kedua, data yang dipecah ke banyak tabel harus digabungkan lagi saat ditampilkan, dan penggabungan itu bisa membuat sistem lebih lambat. Karena itu, sistem besar di dunia nyata kadang sengaja menyimpan sebagian data dobel demi kecepatan. Ketiga, struktur yang rapi tidak mencegah semua kesalahan. Salah ketik tetap bisa terjadi, dan mencegah satu kamar dipesan dua orang sekaligus juga membutuhkan aturan di aplikasinya, bukan hanya di susunan tabelnya.
+>
+> Jadi, intinya: satu fakta, satu tempat. Dengan begitu, data lebih mudah dijaga agar tetap konsisten, walaupun desain ini bukan obat untuk semua masalah.
 
 ---
 
@@ -93,16 +109,18 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 *   **Aturan:** Terstruktur, objektif, menggunakan kalimat aktif, menghindari kalimat pasif berbelit-belit, dan menyertakan bukti pendukung secara transparan.
 
 > **Draf Ringkasan 200 Kata Anda:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+>
+> **Mahasiswa STI ITB Merancang Basis Data Pemesanan Perjalanan yang Mencatat Setiap Fakta Satu Kali**
+>
+> Bandung, 5 Desember 2026. Kelompok K01-G06 mata kuliah IF2040 Pemodelan Basis Data, Institut Teknologi Bandung, merancang basis data untuk sistem pemesanan perjalanan fiktif bernama BasdatTravel. Rancangan ini menyimpan data pelanggan, hotel, kamar, dan pemesanan dengan prinsip "satu fakta, satu tempat".
+>
+> Sistem pencatatan yang menyalin data yang sama berulang kali rawan menghasilkan data yang saling bertentangan. Contohnya, satu hotel bisa tercatat dengan dua alamat berbeda. Untuk mencegahnya, kelompok ini memisahkan setiap jenis data ke tabel sendiri, memberi setiap baris nomor identitas unik, dan menghubungkan tabel melalui rujukan nomor tersebut. Dengan susunan ini, perubahan alamat hotel cukup dilakukan pada satu baris, dan penghapusan satu pesanan tidak ikut menghapus data hotel yang dirujuknya.
+>
+> Kelompok mengerjakan proyek dalam tiga tahap: menggambar denah data (Milestone 1), mengubah denah menjadi susunan tabel (Milestone 2), lalu memeriksa dan merapikan tabel agar tidak ada data ganda (Milestone 3). Kelompok membangun rancangan akhir di MariaDB/MySQL dan mengujinya dengan data contoh.
+>
+> Rancangan ini memiliki batas. Pengujian belum memakai data pelanggan nyata maupun beban pengguna dalam jumlah besar. Pemisahan tabel juga dapat memperlambat penampilan data, dan mencegah pemesanan ganda tetap memerlukan aturan pada aplikasi. Dokumen tiap milestone menjadi bukti proses perancangan dan dapat diperiksa untuk menelusuri setiap keputusan desain.
+>
+> *Jumlah kata:* 198 kata (tanpa judul).
 
 ---
 
@@ -113,21 +131,35 @@ Sekarang, kemas gagasan inti Anda ke dalam empat lapis format komunikasi yang ad
 ```
 +-----------------------------------------------------------------------------------+
 | RANCANGAN SKETSA VISUAL / STRUKTUR LAYOUT                                         |
-| (Gambarkan kotak-kotak informasi, panah alur proses, dan judul utama)             |
 |                                                                                   |
+|   JUDUL: SATU FAKTA, SATU TEMPAT                                                  |
+|   Subjudul: Cara basis data BasdatTravel menjaga data pemesanan tetap konsisten   |
 |                                                                                   |
+|  [PANEL 1: MASALAH]                     [PANEL 2: SOLUSI]                         |
+|  +---------------------------+          +----------+     +----------+             |
+|  | Pesanan | Hotel | Alamat  |          |  HOTEL   |<----|  KAMAR   |             |
+|  | P01     | Hotel A | Jl. X |          | (alamat  |     +----------+             |
+|  | P02     | Hotel A | Jl. Y | <- beda! |  1 kali) |          ^                   |
+|  +---------------------------+          +----------+          |                   |
+|  Alamat disalin berulang                +-----------+   +-----------+             |
+|  -> mudah bertentangan                  | PELANGGAN |-->| PEMESANAN |             |
+|                                         +-----------+   +-----------+             |
+|                                         Panah = "merujuk nomor identitas"         |
 |                                                                                   |
+|  [PANEL 3: 3 LANGKAH]                                                             |
+|  (1) Gambar denah data --> (2) Pisah jadi tabel --> (3) Cek & rapikan data ganda  |
 |                                                                                   |
+|  [PANEL 4: BATAS JUJUR]                                                           |
+|  ! Proyek kuliah, diuji dengan data contoh, belum dipakai sistem nyata            |
+|  ! Tidak mencegah salah ketik; pemesanan ganda butuh aturan di aplikasi           |
 |                                                                                   |
-|                                                                                   |
-|                                                                                   |
-|                                                                                   |
+|  Sumber: Dokumen Tugas Besar IF2040 Kelompok K01-G06 (Milestone 1-3)              |
 +-----------------------------------------------------------------------------------+
 ```
-*   **Judul Visual (Tanpa Clickbait):** ______________________________________________________
+*   **Judul Visual (Tanpa Clickbait):** Satu Fakta, Satu Tempat: Cara Basis Data BasdatTravel Menjaga Data Pemesanan Tetap Konsisten
 *   **Deskripsi Teks Alternatif (Alt Text) untuk Aksesibilitas:**  
     *(Tuliskan 1-2 kalimat penjelasan visual untuk pembaca layar/layanan tunanetra)*  
-    > ______________________________________________________________________________________
+    > Infografis empat panel. Panel pertama menunjukkan satu tabel yang mencatat hotel yang sama dengan dua alamat berbeda; panel kedua menunjukkan data yang dipisah ke tabel pelanggan, pemesanan, kamar, dan hotel yang saling terhubung dengan panah rujukan; panel ketiga berisi tiga langkah perancangan; dan panel keempat memuat batasan bahwa ini proyek kuliah yang diuji dengan data contoh.
 
 ---
 
@@ -142,15 +174,43 @@ Lakukan uji coba draf Anda kepada rekan kelompok lain (yang berperan sebagai "Pu
 
 | Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
 |--------------------------|------------|------------------------------------------------|
-| **1. Kejernihan Esensi**  
-*(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | | |
-| **2. Kemerdekaan Audien**  
-*(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | | |
-| **3. Kelenturan Analogi**  
-*(Apakah analogi yang dipakai relevan dengan dunia publik?)* | | |
-| **4. Kejujuran Batas**  
-*(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | | |
+**Pengamat dan materi yang diuji (5 Desember 2026):**
+
+| Pengamat | Latar | Materi | Medium |
+|---|---|---|---|
+| A | Tidak terlibat dalam proyek | Format A + Format B (versi awal) | Pesan pribadi |
+| W | Bukan mahasiswa teknik/IT (dinyatakan sendiri) | Format B dengan batasan revisi 1 | Balasan story WhatsApp |
+| B | Mahasiswa IT, mengenali proyek sebagai "tubes basdat" | Format B dengan batasan revisi 1, lalu batasan revisi 2 | Balasan story WhatsApp |
+
+Skor ditulis berurutan **A / W / B**. Seluruh kutipan disalin apa adanya dari balasan pengamat; formatnya serupa karena ketiganya menjawab daftar pertanyaan yang sama.
+
+| Dimensi Penilaian Publik | Skor (1-3) | Bukti Perilaku & Catatan Masukan dari Pengamat |
+|--------------------------|------------|------------------------------------------------|
+| **1. Kejernihan Esensi** *(Apakah makna inti tersampaikan dengan benar tanpa distorsi?)* | 3 / 3 / 3 | A: "Intinya langsung ketangkep dari awal baca." W: "gampang dimengerti walau aku bukan anak teknik/kuliah di jurusan itu." B: "Buat ukuran penjelasan ke orang awam, alurnya udah pas dan nggak bertele-tele." |
+| **2. Kemerdekaan Audien** *(Apakah bebas dari kesan menakut-nakuti atau memaksa?)* | 3 / 3 / 3 | A: "penyampaiannya santai dan informatif." W: "malah kayak lagi ngobrol santai biasa." B: "penyampaiannya objektif dan santai." |
+| **3. Kelenturan Analogi** *(Apakah analogi yang dipakai relevan dengan dunia publik?)* | 3 / 3 / 3 | A: "nyambung banget sama kegiatan sehari-hari." W: "langsung kebayang maksudnya." B: "nggak dipaksain biar kelihatan canggih." |
+| **4. Kejujuran Batas** *(Apakah risiko/keterbatasan solusi disampaikan terbuka?)* | 2 / 2 / 2 → **3** (B, revisi 2) | A: "penjelasannya agak singkat jadi masih agak penasaran dampaknya apa." W: "bagian dampaknya agak singkat." B: "dampak teknis/efek lanjutannya agak terlalu singkat jadi orang awam mungkin belum ngeh risiko kalau batasan itu kejadian." Setelah revisi 2, B menilai 3: "dampaknya sekarang udah jauh lebih jelas." |
+
+**Istilah yang membingungkan:** tidak ada. Balasan pertama A masih memuat teks templat yang belum terisi ("[sebutkan 1 istilah jika ada]"); setelah ditanyakan kembali, A menegaskan tidak ada istilah yang membingungkan.
+
+**Pemeriksaan ketepatan oleh pengamat IT (B):** "Nggak ada yang salah atau nyesatin kok. Penyederhanaannya udah cukup akurat secara konsep—nggak overclaim kemampuan sistemnya, tapi tetep gampang dicerna sama orang non-IT."
 
 ### **Rekomendasi Perbaikan untuk Putaran Kedua:**
-> __________________________________________________________________________________________
-> __________________________________________________________________________________________
+> **Putaran perbaikan yang sudah dijalankan:**
+>
+> 1. **Revisi 1 (belum berhasil).** Setiap batasan pada Format B ditambah satu kalimat "Akibatnya…". W dan B tetap memberi skor 2 dengan alasan yang sama dengan A. Kesimpulannya, menambahkan kata "akibatnya" belum cukup; dampaknya masih abstrak dan belum terbayang sebagai kejadian nyata bagi pengguna.
+> 2. **Revisi 2 (berhasil menurut B).** Setiap batasan ditulis ulang sebagai skenario konkret: apa yang terjadi, siapa yang terdampak, dan apa yang dibutuhkan untuk mengatasinya. Versi final bagian "Batasan Jujur":
+>
+>    > Ada tiga batasan, dan saya jelaskan juga apa yang bisa terjadi kalau batasan itu muncul.
+>    >
+>    > **1. Belum diuji dengan banyak pengguna.** Kami hanya mencoba dengan data contoh berjumlah kecil. Bayangkan musim libur, ribuan orang membuka aplikasi bersamaan: halaman bisa jadi lambat atau gagal dimuat, dan kami belum punya bukti rancangan ini kuat menghadapinya. Untuk tahu jawabannya, perlu uji dengan data dan pengguna yang jauh lebih banyak.
+>    >
+>    > **2. Data yang terpisah harus digabung lagi.** Untuk menampilkan satu riwayat pesanan, sistem perlu mengambil nama pelanggan, data kamar, dan alamat hotel dari tiga tabel lalu menyatukannya. Makin banyak data, makin berat prosesnya, jadi pengguna bisa menunggu lebih lama sebelum riwayatnya muncul. Karena itu, sistem besar kadang sengaja menyimpan sebagian data dobel demi kecepatan.
+>    >
+>    > **3. Susunan rapi tidak mencegah semua kesalahan.** Kalau petugas salah ketik alamat hotel, semua pesanan yang merujuk hotel itu ikut menampilkan alamat yang salah, dan tamu bisa datang ke tempat yang keliru. Kelebihannya, perbaikannya cukup di satu baris. Lalu kalau dua orang menekan "pesan" untuk kamar yang sama di detik yang sama, tanpa aturan tambahan di aplikasi keduanya bisa sama-sama dapat konfirmasi, dan salah satunya kecewa saat tiba di hotel.
+>
+> **Rekomendasi untuk putaran berikutnya:**
+>
+> 1. Menguji revisi 2 kepada pengamat non-IT (A atau W), karena skor 3 setelah revisi baru berasal dari pengamat IT.
+> 2. Menguji Format C (siaran pers) dan Format D (infografis) yang belum dinilai pengamat.
+> 3. Menerapkan pola "skenario konkret" pada batasan di Format C dan Format D, yang saat ini masih ditulis singkat.
