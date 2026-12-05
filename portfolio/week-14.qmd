@@ -1,25 +1,157 @@
 ---
-title: "AI-Mediated Communication Design"
-week: 14
-status: "Belum dimulai"
-self_score: "—"
-assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
-categories: [AI, Ethics]
+title: "Lembar Kerja Bab 14"
 ---
 
-## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+# Lembar Kerja Praktis: Spesifikasi Kopilot dan Manajemen Risiko AI
 
-## Evidence wajib
+Lembar kerja ini dirancang untuk memastikan bahwa integrasi Kecerdasan Buatan (AI) dalam komunikasi tetap menempatkan martabat manusia sebagai pusat. Sebagai arsitek komunikasi, Anda bertanggung jawab menjaga keaslian suara dan memelihara relasi, sementara AI berperan sebagai pendamping teknis. Gunakan instrumen ini sebagai arsitektur etis sebelum Anda memproses pesan apa pun melalui AI.
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+**Kasus yang dianalisis:** penggunaan AI (Claude) selama pengerjaan tugas Minggu 13 "Public Contribution Challenge" pada 5 Desember 2026. AI menyusun Lembar Kerja Bab 13, portofolio, serta pesan-pesan yang saya kirim kepada empat orang: A (pengamat pertama), O (anggota kelompok tubes, untuk izin), penonton story WhatsApp, serta W dan B (pengamat putaran kedua).
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Catatan kejujuran:** lembar kerja ini seharusnya diisi *sebelum* AI dipakai. Pada kasus ini instrumen diterapkan **setelah** penggunaan berlangsung, sebagai audit. Karena itu setiap bagian memuat dua hal: apa yang sebenarnya terjadi, dan spesifikasi perbaikan untuk penggunaan berikutnya.
 
-{{< include ../includes/evidence-template.md >}}
+* * *
+
+## 1\. Identitas Pengguna dan Konteks Komunikasi
+
+Sebelum melibatkan AI, Anda harus memetakan tiga lapis keberadaan manusia (Source 1.7) untuk memastikan komunikasi tidak tereduksi menjadi sekadar data teknis.
+
+-   **Nama Pengguna:** Muhammad Daffa Aprilianto (18225043)
+-   **Nama Pribadi (Target):** A, O, W, dan B (teman dan anggota kelompok, ditulis dengan inisial), serta penonton story WhatsApp
+-   **Domain Komunikasi (Source 1.9):** (Pilih salah satu)
+    -   \[ \] **Diri Sendiri (Intrapribadi):** Percakapan batin dan refleksi.
+    -   \[x\] **Keluarga dan Sahabat (Relasi Dekat):** Kehadiran dan dukungan emosional.
+    -   \[ \] **Rekan Kerja dan Pelanggan (Profesional):** Penciptaan nilai dan koordinasi.
+    -   \[ \] **Tetangga dan Komunitas (Sosial/Kolektif):** Deliberasi dan tindakan bersama.
+    -   \[ \] **Dunia (Publik):** Kontribusi gagasan dan dampak luas.
+
+    Domain relasi dekat dipilih karena pesan yang dimediasi AI dikirim kepada teman untuk meminta tolong. Artefak publiknya (story) termasuk domain Dunia, tetapi yang dianalisis di sini adalah pesan-pesan permintaan tolong itu.
+-   **Analisis Tiga Lapis Komunikasi:**
+    -   **Pribadi (Dignity & History):** A, W, dan B adalah teman yang meluangkan waktu untuk menilai tugas saya tanpa imbalan; O adalah anggota kelompok yang ikut memiliki proyek BasdatTravel. Ketiganya berhak tahu bahwa yang mereka nilai adalah tugas kuliah, dan O berhak menolak proyek kelompok dipublikasikan. Bantuan mereka adalah kebaikan, bukan kewajiban.
+    -   **Kepribadian (Trends):** Relasi dengan teman sebaya terbiasa memakai bahasa chat santai. Permintaan yang terlalu formal akan terasa asing, sedangkan permintaan yang terlalu panjang berisiko diabaikan.
+    -   **Peran Naratif Anda:** teman yang meminta tolong dengan sopan dan tidak memaksa, serta anggota kelompok yang menghormati kepemilikan bersama atas proyek. _Tanggung jawab peran ini tidak dapat didelegasikan kepada AI._
+
+* * *
+
+## 2\. Instrumen I: Matriks 'Lampu Lalu Lintas Risiko' AI
+
+Gunakan matriks ini untuk menentukan batas kewenangan AI. Matriks ini merupakan sintesis dari standar etika dalam Lampiran E.4 dan E.5.
+
+| Warna/Tingkat Risiko | Kriteria/Konteks Situasi | Tindakan Eskalasi/Mitigasi |
+| --- | --- | --- |
+| Hijau (Risiko Rendah) | Tugas teknis, perbaikan tata bahasa, pengolahan format, atau simulasi ide awal yang bersifat administratif. | AI dapat digunakan secara luas. Wajib melakukan pemeriksaan mandiri terhadap hasil keluaran sebelum digunakan. |
+| Kuning (Risiko Sedang) | Komunikasi yang melibatkan interpretasi nilai, data sensitif, atau penyusunan draf pesan penting dalam domain profesional. | Wajib melakukan tinjauan manusia yang ketat terhadap bias, asumsi tersembunyi, dan ketepatan nada (Source E.6). |
+| Merah (Risiko Tinggi) | Permintaan maaf, konflik personal, keputusan nilai/etis, penilaian karakter manusia, atau situasi dengan risiko relasi yang tinggi. | DILARANG menggunakan AI dalam pengambilan keputusan atau penyusunan pesan. Komunikasi harus dilakukan secara manual dan autentik oleh manusia (Source E.4). |
+
+**Penempatan setiap penggunaan AI pada kasus ini:**
+
+| Penggunaan AI | Warna | Yang terjadi | Penilaian |
+| --- | --- | --- | --- |
+| Menyusun format LK, tabel jargon, dan menghitung jumlah kata | Hijau | AI menyusun; saya memakai | Sesuai |
+| Menyusun pitch, naskah 3 menit, siaran pers, dan infografis | Kuning | AI menyusun; saya memeriksa nama entitas ERD | Sesuai, tetapi tinjauan nada belum ketat |
+| Menyusun pesan permintaan nilai kepada A, W, dan B | Kuning | AI menyusun dalam gaya chat saya; **dikirim persis tanpa diubah** | Tinjauan manusia kurang; suara saya digantikan bahasa AI |
+| Menyusun pesan izin kepada O | Kuning | AI menyusun; **dikirim persis tanpa diubah** | Izin tetap diminta, tetapi kata-katanya bukan kata-kata saya |
+| Menentukan skor dan komentar pengamat | Merah | **AI tidak dipakai**; skor dan komentar berasal dari A, W, dan B | Sesuai |
+| Menilai apakah balasan teman asli | Merah | AI menandai kemiripan balasan; **keputusan diambil saya**, AI tidak memutuskan | Sesuai |
+| Menilai diri sendiri (self-assessment) | Kuning | AI mengusulkan skor; saya menyetujui | Perlu tinjauan lebih kritis |
+
+* * *
+
+## 3\. Instrumen II: Format Spesifikasi Kopilot Komunikasi
+
+Rancang penggunaan AI sebagai asisten (kopilot) dengan batasan yang tegas untuk melindungi integritas relasi.
+
+-   **Memori Relasi & Shared History:**
+    -   A, W, dan B adalah teman yang bersedia membantu; W bukan mahasiswa IT, B mahasiswa IT.
+    -   O adalah anggota kelompok tubes K01-G06 yang ikut memiliki proyek BasdatTravel.
+    -   AI tidak mengetahui kedekatan saya dengan masing-masing orang, cara kami biasa saling meminta tolong, maupun apakah mereka sedang sibuk. Hal-hal itu hanya saya yang tahu.
+-   **Tujuan Transisi (TAIDA):** Perubahan keadaan apa yang diinginkan?
+    -   **Target:** A, W, dan B sebagai pengamat; O sebagai pemberi izin.
+    -   **Attention:** Pesan menjelaskan bahwa ini tugas KIPP untuk menjelaskan proyek kepada orang awam.
+    -   **Interest:** Permintaannya ringan: membaca teks dan memberi skor 1–3 dengan alasan singkat.
+    -   **Desire:** Teman dapat membantu tanpa merasa terbebani; O yakin proyek kelompok tidak disalahgunakan.
+    -   **Action:** Pengamat mengirim skor dan komentar; O memberi atau menolak izin.
+-   **Peran AI (Pilih satu - Source 14.7):**
+    -   \[ \] Cermin (Refleksi diri) | \[ \] Pelatih (Latihan respons) | \[ \] Penerjemah (Alih ragam bahasa)
+    -   \[x\] Kopilot (Penyusun draf) | \[ \] Mediator (Pencari titik temu) | \[ \] Agen Terdelegasi (Tugas terbatas)
+
+    **Yang terjadi:** permintaan awal saya ("kamu nulis yang tinggal aku copas ke github") membuat peran AI bergeser mendekati Agen Terdelegasi, karena keluarannya saya pakai tanpa diubah. **Spesifikasi perbaikan:** AI tetap Kopilot; setiap draf pesan kepada orang lain wajib saya tulis ulang sebelum dikirim.
+-   **Data Minimum:** Informasi apa yang diberikan ke AI? _(Peringatan: Dilarang memasukkan data pribadi atau rahasia tanpa dasar sah sesuai Source E.7)._
+
+    | Diberikan ke AI | Tidak diberikan atau disamarkan |
+    | --- | --- |
+    | Balasan teman, disalin utuh | Nama lengkap teman: hanya inisial A, W, B, O |
+    | Jumlah penonton story dan isi balasannya | Nomor kontak dan tangkapan layar percakapan |
+    | Nama entitas ERD dan konteks proyek | Isi dokumen tubes dan data dummy |
+
+    **Temuan:** AI memiliki memori dari percakapan sebelumnya yang memuat nama anggota kelompok tubes, dan sempat menyebut satu nama sebagai contoh penerima pesan izin. Data itu tidak saya masukkan pada sesi ini. **Spesifikasi perbaikan:** saya memeriksa nama yang muncul di keluaran AI dan menggantinya dengan inisial sebelum dokumen dikumpulkan.
+-   **Kewenangan Keterlibatan AI:**
+    -   \[ \] Hanya membantu struktur/kerangka berpikir.
+    -   \[ \] Memperluas kosakata/repertoar bahasa.
+    -   \[x\] Menyusun draf sintesis pesan secara utuh.
+
+    **Spesifikasi perbaikan:** untuk pesan kepada teman, kewenangan AI diturunkan menjadi "memperluas repertoar bahasa": AI memberi pilihan kalimat, saya yang menyusun pesannya.
+-   **Larangan (Prohibitions):** AI dilarang menggunakan nada agresif, dilarang membuat janji palsu, dan dilarang memberikan penilaian karakter. _Ingat: AI tidak memikul tanggung jawab relasional—beban tanggung jawab tetap pada Anda (Source 14.14)._
+
+    Larangan yang berlaku dan teramati pada kasus ini:
+    1. AI tidak boleh mengarang respons pengamat, skor, atau jumlah penonton. *(Teramati: AI menolak menulis respons yang tidak terjadi dan meminta data asli.)*
+    2. AI tidak boleh memutuskan apakah balasan teman asli atau tidak. *(Teramati: AI hanya menandai kemiripan; keputusan diambil saya.)*
+    3. AI tidak boleh mengirim pesan atas nama saya. *(Teramati: semua pesan dikirim oleh saya.)*
+-   **Mitigasi Risiko:**
+
+    | Kekeliruan AI yang terjadi | Cara terdeteksi | Perbaikan |
+    | --- | --- | --- |
+    | AI menulis "Skor 1–4" padahal skalanya 1–3 untuk empat pertanyaan | Saya bertanya "ini maksudnya apa" | AI meralat dan memberi contoh tabel |
+    | AI memberi instruksi bertentangan: "pitch aja cukup", lalu meminta penjelasan karena penilaian A menyebut isi Format B | Saya bingung dan menanyakan ulang apa yang harus dikirim | AI mengakui kesalahan dan berhenti meminta pengiriman ulang |
+    | AI hendak membuat infografis berupa gambar | Saya memberi tahu bahwa evidence yang dapat diperiksa hanya berupa teks | Pembuatan infografis dihentikan |
+    | AI mengusulkan kasus UAS untuk Minggu 14 | Saya menilai kasus itu terlalu rumit | Kasus diganti sesuai keputusan saya |
+-   **Tinjauan Manusia:** **Yang terjadi:** tinjauan saya berfokus pada fakta (nama entitas, isi balasan) dan kebingungan instruksi, tetapi tidak pada keaslian suara: seluruh pesan dikirim persis seperti tulisan AI. **Spesifikasi perbaikan:** sebelum mengirim, saya membaca draf dan bertanya "apakah ini kalimat yang akan saya tulis sendiri kepada orang ini?"; kalimat yang tidak terasa seperti saya diganti.
+
+* * *
+
+## 4\. Panduan Operasional: Prompt Berpusat pada Manusia
+
+Berdasarkan prinsip Bab 14.15 dan 2.12, terapkan panduan berikut saat berinteraksi dengan AI:
+
+-   **Gunakan AI sebagai cermin reflektif (Source 2.12), bukan sebagai hakim karakter.** Jangan meminta AI menentukan identitas atau "siapa sebenarnya" seseorang.
+    -   *Penerapan:* ketika AI menandai kemiripan balasan A, W, dan B, keputusan tentang kejujuran teman saya tidak diserahkan kepada AI. Saya yang menjamin bahwa balasan itu ditulis oleh orang.
+-   **Gunakan AI untuk memperluas repertoar, bukan menggantikan suara autentik.** AI membantu Anda menemukan alternatif pilihan bahasa, namun Anda yang memilih mana yang paling mewakili martabat Anda.
+    -   *Penerapan:* **belum terpenuhi.** Pesan kepada teman ditulis AI dengan meniru gaya chat saya dan dikirim persis. Ini menjadi perbaikan utama.
+-   **Fokus pada Penciptaan Nilai.** Instruksikan AI untuk mencari solusi yang menguntungkan kedua pihak, bukan strategi untuk memenangkan argumen secara sepihak.
+    -   *Penerapan:* pesan permintaan nilai memberi teman ruang untuk jujur ("jujur aja gapapa") dan menerima skor rendah sebagai masukan, bukan menekan mereka memberi skor tinggi.
+-   **Jangan mendelegasikan empati.** AI bisa mensimulasikan kata-kata empati, namun kehadiran batiniah hanya bisa diberikan oleh Anda sebagai manusia.
+    -   *Penerapan:* ucapan terima kasih kepada teman berasal dari draf AI. Ke depan, terima kasih ditulis sendiri.
+
+**Penerapan spesifikasi perbaikan (permintaan nilai ulang kepada W):**
+
+| Komponen | Sebelum audit | Setelah audit |
+| --- | --- | --- |
+| Kewenangan AI | Menyusun draf pesan utuh | Memberi tiga pilihan kalimat saja |
+| Penyusun pesan | AI; dikirim persis | Saya; ditulis ulang dengan kata-kata sendiri |
+| Transparansi | Tidak ada | Pesan susulan kepada W: "Btw, chatku sebelumnya soal tugas ini drafnya dibantu AI ya, tapi yang barusan murni aku tulis sendiri. Makasih banyak udah bantu" (kata "murni" kurang tepat karena pesan itu mengacu pada pilihan kalimat AI) |
+| Hasil | Skor dan izin diperoleh | W memberi skor 3 dan membalas: "Aman banget, santai aja! Yang penting isinya tetap jelas dan enak dibaca kok." |
+
+Pesan yang saya tulis: "Makasih banget saran soal dampaknya, kepake banget! Bagian itu udah aku revisi nih. Menurut kamu yang bukan anak IT, sekarang udah kebayang belum? Tolong kasih nilai 1–3 lagi dong sama alasannya"
+
+* * *
+
+## 5\. Daftar Periksa Etika (The Final Gate)
+
+Gunakan daftar ini sebagai verifikasi akhir sebelum tombol "Kirim" ditekan.
+
+-   \[x\] Apakah saya tetap memegang tanggung jawab penuh atas dampak relasional dari pesan ini? (Source E.1) — *Ya; semua pesan dikirim oleh saya dan menjadi tanggung jawab saya.*
+-   \[ \] Apakah keluaran AI sudah saya periksa secara manual terhadap fakta, asumsi bias, dan ketepatan nada? — *Sebagian pada pesan kepada A, O, dan B (fakta diperiksa, nada dan keaslian suara tidak); terpenuhi pada pesan kepada W yang saya tulis ulang sendiri.*
+-   \[x\] Apakah pesan ini menghormati martabat penerima sebagai pribadi (person) dan bukan sekadar kategori? — *Ya; permintaan bersifat sukarela, dan O diberi ruang untuk menolak.*
+-   \[x\] Apakah saya telah memastikan AI tidak digunakan untuk menangani konflik merah (konflik personal/etik)? — *Ya; skor, keaslian balasan, dan izin diputuskan manusia.*
+-   \[x\] Apakah saya telah menyamarkan data sensitif sebelum diproses oleh AI? — *Ya; teman ditulis dengan inisial, tanpa nomor kontak atau tangkapan layar.*
+
+* * *
+
+## 6\. Pernyataan Transparansi (Sesuai Lampiran E.7)
+
+Jika konteks profesional atau akademik menuntut transparansi, gunakan format standar berikut:
+
+_"Draf pesan ini disusun dengan bantuan AI sebagai Kopilot (penyusun draf), namun isi, keputusan akhir, dan tanggung jawab sepenuhnya berada pada Muhammad Daffa Aprilianto."_
+
+Pernyataan ini berlaku untuk Lembar Kerja Bab 13, portofolio Minggu 13, dan pesan-pesan kepada A, O, W, dan B. Pesan kepada A, O, dan B dikirim **tanpa** pernyataan bahwa drafnya dibuat AI; hal ini dicatat sebagai kekurangan transparansi. Kepada W, peran AI sudah saya sampaikan melalui pesan susulan.
