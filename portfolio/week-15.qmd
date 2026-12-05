@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -12,14 +12,218 @@ categories: [Assessment, Capstone]
 
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
-## Evidence wajib
+## Bagian I — Profil awal: sasaran pertumbuhan
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+Pada Minggu 1 saya memetakan lima character dari lima domain. Di setiap character saya menuliskan risiko yang paling mungkin muncul, dan dari risiko itulah sasaran pertumbuhan semester ini saya rumuskan:
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Character Minggu 1 | Risiko yang saya tulis sendiri | Sasaran pertumbuhan |
+|---|---|---|
+| Intra-self — pembelajar gigih | Terlalu keras kepada diri sendiri | Memisahkan fakta dari cerita batin sebelum bereaksi |
+| Sahabat inklusif | Diam saat topik sensitif | Berani menyampaikan hal yang sulit tanpa menyerang |
+| Anggota tim proyek | Ambiguitas dibiarkan karena canggung | Bertanya lebih dahulu sebelum menyimpulkan |
+| Panitia lomba | Menghindari konfrontasi | Tegas tentang batas dan kesepakatan, tetap menjaga relasi |
+| Pemberi opini teknis | Terlalu teknis dan menggurui | Menyederhanakan tanpa mengubah makna inti |
 
-{{< include ../includes/evidence-template.md >}}
+Satu kecenderungan menghubungkan kelimanya: saya cenderung **menyimpulkan lebih dahulu, baru bertanya**. Capstone ini menguji apakah kecenderungan itu sudah berubah.
+
+## Bagian II — Artefak inti lintas domain
+
+| Domain | Minggu | Artefak dan bukti nyata | Skor diri |
+|---|---|---|---:|
+| Diri | 2 | Jurnal momen tidak bisa menjawab juri BCC Sandbox 3.0: memisahkan fakta, cerita, dan emosi (malu 7/10, detak jantung ~120 bpm) | 18 |
+| Relasi dekat | 3 | Mendengarkan R tanpa memperbaiki; saran baru diberikan setelah R memintanya | 18 |
+| Bahasa | 4 | Satu konsep (API) dalam lima ragam, diuji ke tujuh orang nyata | 18 |
+| Profesional | 5, 6–10 | Wawancara discovery dengan W; rangkaian Cek Senin bersama G dari target sampai kesepakatan | 16–19 |
+| Kelompok | 11 | Negosiasi multipihak kelompok tubes BasdatTravel menjelang tenggat Milestone 2 | 19 |
+| Komunitas | 12 | Deliberasi suara musik di sekitar kos; pilot pencatatan disetujui teman kos dan pemilik kos | 19 |
+| Publik | 13 | Basis data BasdatTravel dalam empat bahasa publik; story WhatsApp dan tiga putaran uji | 19 |
+| AI | 14 | Audit penggunaan AI di Minggu 13; draf AI dibandingkan dengan pesan yang saya tulis sendiri | 19 |
+
+Setiap artefak di atas memuat konteks, kutipan percakapan asli, dan refleksi di halamannya masing-masing.
+
+## Bagian III — Jejak perbaikan: versi awal, umpan balik, versi berikutnya
+
+| Minggu | Versi awal | Umpan balik | Versi berikutnya |
+|---|---|---|---|
+| 4 | Versi Public diuji ke A, tetapi balasan A berlabel teks AI | Balasan tidak dapat dihitung sebagai evidence | Diuji ulang ke I (nenek saya, benar-benar awam); versi Customer diubah ke v3 setelah J menunjuk kalimat yang berisiko |
+| 5 | Evidence berupa tautan dan tangkapan layar | Dosen mengembalikan untuk revisi: evidence harus ditulis sebagai teks | Transkrip wawancara disalin utuh sebagai teks di dalam file |
+| 7 | Jeda dua jam antarpraktikum diisi latihan soal | G: "kalau lu belum belajar dasarnya dan langsung ke latsol ... lu cooked sih" | Jeda dipakai untuk membaca dasar, lalu soal mudah |
+| 13 | Batasan ditulis sebagai daftar singkat | Tiga pengamat memberi skor 2: "dampaknya agak singkat" | Revisi 1 gagal; revisi 2 berupa skenario konkret dinilai 3 oleh B |
+| 14 | Pesan kepada teman dikirim persis seperti draf AI | Audit saya sendiri: suara autentik tergantikan | Pesan kepada W ditulis sendiri dari pilihan kalimat AI, disertai pengakuan peran AI |
+
+## Bagian IV — Capstone: menutup rangkaian Cek Senin bersama G
+
+### Person, character, dan state
+
+G adalah mahasiswa seangkatan yang mengambil praktikum PBO dan Basdat pada hari yang sama. Rangkaian kami dimulai di Minggu 6, ketika saya menguji apakah tabrakan jadwal hanya saya alami. Di Minggu 7 lahir rutinitas **Cek Senin**, di Minggu 9 ditambah tindakan sepuluh menit pada hari Senin, dan di Minggu 10 kami menyepakati periode lapor tiga minggu (9, 16, 23 November 2026) dengan satu checkpoint.
+
+- **Character saya:** teman sebaya yang mengusulkan rutinitas, bukan pemilik waktu belajar G. Seluruh wewenang pelaksanaan ada pada G.
+- **State awal capstone:** kesepakatan Minggu 10 sudah selesai dijalankan, tetapi belum pernah ditutup secara resmi. Keputusan tentang kelanjutan Cek Senin juga belum pernah diambil.
+- **Objective:** menutup kewajiban lapor secara eksplisit, mengevaluasi bersama, dan membiarkan G sendiri yang memutuskan Cek Senin dilanjutkan, diubah, atau dihentikan, sambil meminta umpan balik jujur tentang cara saya.
+
+### Bukti pelaksanaan kesepakatan Minggu 10
+
+| Tanggal | Laporan G |
+|---|---|
+| Senin, 9 November 2026 | "udh cuyy" |
+| Senin, 16 November 2026 | "udhh" |
+| Senin, 23 November 2026 | "udhh juga cuy" |
+
+Checkpoint yang dijanjikan di Minggu 10 juga terlaksana. Saya memberi G jalan keluar terbuka:
+
+> **Saya:** "cuy ini kamu gpp kan, kalo kamu merasa keganggu bilang aja, gpp kita stop dulu"
+>
+> **G:** "gapapa cuy malah aku skearang merasa ngga keteteran"
+
+Tanggal persis pesan checkpoint ini tidak tercatat. Nilai praktikum terbaru G belum keluar, sehingga perubahan nilai setelah Minggu 9 (PBO 130/300 menjadi 180/300) belum dapat diperbarui.
+
+### Performance plan
+
+| Urutan | Langkah | Tujuan |
+|---|---|---|
+| 1 | Berterima kasih dan menutup kewajiban lapor | Komitmen yang berakhir tidak dibiarkan menggantung |
+| 2 | Menanyakan perubahan yang paling terasa | Evaluasi dari pengalaman G, bukan dari klaim saya |
+| 3 | Menawarkan tiga pilihan: lanjut, ubah, atau berhenti | Keputusan tetap milik G |
+| 4 | Meminta umpan balik tentang cara saya | Menilai keadaan relasi, bukan hanya hasil tugas |
+
+### Transkrip percakapan penutup (5 Desember 2026, chat pribadi)
+
+> **Saya:** "Makasih banget udah rutin lapor 3 minggu penuh kemarin. Pencatatannya udah beres, jadi sekarang udah nggak usah lapor lagi ya"
+>
+> **G:** "aman cuyy, dengan senang hati"
+>
+> **Saya:** "Kemarin kamu bilang sekarang udah nggak keteteran, perubahan yang paling kerasa di mananya tuh"
+>
+> **G:** "enak lah intinya aku nyisain Waktu sehari buat basdat biasanya rabu dan sehari buat oop biasanya kamis untuk belajar kalo memang minggu itu lagi sibukkkkk parahhhhhhh. intinya sehari buat masing masing praktikum itu udh minimallll banget menurut ku"
+>
+> **Saya:** "Buat ke depannya, jadwal cek Senin mau kamu terusin mandiri, disesuaikan lagi, atau distop aja? Bebas ikut nyamannya kamu aja."
+>
+> **G:** "aku akan nerusin mandiri kalo memang minggu nya udh kebayang bakalan jadi minggu keos"
+>
+> **Saya:** "Boleh jujur ya, selama ini ada gaya aku pas nanya atau ngingetin yang bikin kamu risih atau kurang nyaman nggak? Santai aja kalau mau bilang."
+>
+> **G:** "AMAN BANGETTT CUYY , lu baik bet sma gw dh fr"
+
+### Decisive adaptation
+
+Jawaban G pada pertanyaan kedua memuat hal yang tidak ada dalam rancangan saya: satu hari penuh per praktikum pada minggu sibuk. Saya membacanya sebagai pengganti tindakan sepuluh menit, lalu menanyakannya:
+
+> **Saya:** "Bentar, berarti sekarang kamu nggak pakai cara yang 10 menit hari Senin lagi dong, malah langsung ngeblok satu hari penuh per praktikum? Itu inisiatif kamu ubah sendiri? Kok bisa ngerasa lebih pas begitu?"
+>
+> **G:** "bukan langsung ngeblok gitu, itu batas minimum aku kalo missal memang lagi parah minggunya, missal ternyata pas lagidisusun jadwal prioritas bisa ditambah Waktu belajar buat praktkum maka akan ku tambah"
+
+Tafsiran saya keliru, dan G meluruskannya. Cek Senin tidak diganti. G menambahkan **batas minimum** ke dalamnya: pada minggu yang berat, setiap praktikum mendapat setidaknya satu hari, dan penyusunan prioritas hari Senin tetap menentukan apakah waktunya bisa ditambah.
+
+| Unsur | Rancangan saya (Minggu 7–10) | Yang G jalankan sekarang |
+|---|---|---|
+| Penyusunan prioritas hari Senin | Ada | Tetap ada |
+| Tindakan pembuka | Sekitar sepuluh menit pada hari Senin | Tidak disebut G |
+| Jaminan waktu pada minggu berat | Tidak ada | **Minimal satu hari per praktikum** (Rabu Basdat, Kamis OOP), ditambah bila prioritas memungkinkan |
+| Kapan dipakai | Setiap minggu praktikum | Hanya pada minggu yang "kebayang bakalan jadi minggu keos" |
+
+Rutinitas ini sekarang milik G, bukan milik saya. Saya tidak mencoba mengembalikan G ke rancangan awal, karena bentuk yang ia pilih menjawab masalah yang ia alami sendiri.
+
+Umpan balik tentang cara saya dua kali dijawab "aman":
+
+> **Saya:** "Makasih banyak masukannya. Kalau seandainya ada satu hal yang bisa aku perbaiki pas kemarin nanya atau ngingetin, kira-kira apa ya? Sekecil apa pun nggak apa-apa banget dibilang."
+>
+> **G:** "seingetku si ngga ada cuy, aman aja sumpah"
+
+Saya berhenti menggali setelah jawaban kedua. Mendesak umpan balik negatif dari orang yang sudah dua kali menyatakan nyaman bisa membuat percakapan penutup terasa seperti interogasi. Dua tafsiran tetap terbuka: G memang nyaman, atau G sungkan mengkritik teman. Karena itu saya meminta pengamat dari luar.
+
+### Izin
+
+> **Saya:** "Btw cuy, chat kita soal cek Senin kemarin dari awal aku jadikan bahan buat tugas KIPP (namamu aku tulis inisial doang kok). Boleh kan? Sama satu lagi, kalau aku minta tolong satu temen buat baca obrolan ini buat ngasih masukan ke aku, kira-kira boleh nggak?"
+>
+> **G:** "amann kan cuyyy"
+
+Izin ini mencakup seluruh rangkaian Minggu 6–10 dan capstone, serta pembacaan oleh satu pengamat.
+
+### Observer feedback dan replay
+
+Transkrip saya kirim kepada satu teman yang tidak terlibat. Inisialnya juga G, sehingga di sini ia ditulis **G2**.
+
+> **Saya:** "Cuy, tolong baca obrolanku sama G bentar ya. Kasih masukan 1 poin yang menurutmu udah bagus dari caraku ngobrol, dan 1 poin yang perlu diperbaiki. Jujur aja ya!"
+>
+> **G2:** "Yang udah bagus: Pembawaanmu nggak menghakimi dan ngasih ruang ke G buat milih caranya sendiri. Pilihan katamu juga halus, jadi G kelihatan nyaman dan terbuka banget pas cerita soal jadwal praktikum Basdat sama OOP-nya.
+>
+> Yang bisa diperbaiki: Di bagian nanya soal 'cek 10 menit Senin vs ngeblok satu hari', pertanyaanmu langsung tiga sekaligus dalam satu chat ('nggak pakai yang 10 menit lagi?', 'ubah sendiri?', 'kenapa lebih cocok?'). Untung G ngejelasinnya detail, tapi kadang kalau lagi capek, orang bisa bingung mau jawab yang mana dulu."
+
+Masukan G2 menunjuk kalimat yang sama dengan tempat tafsiran saya keliru. Kalimat itu memuat tiga pertanyaan **dan** satu asumsi ("nggak pakai cara yang 10 menit lagi") yang belum dicek. G menjawab dengan meluruskan asumsinya lebih dahulu, sehingga dua pertanyaan lainnya tidak pernah dijawab langsung.
+
+**Replay** (ditulis setelah masukan G2, tidak dikirim ulang kepada G):
+
+| Versi yang dikirim | Replay |
+|---|---|
+| "Bentar, berarti sekarang kamu nggak pakai cara yang 10 menit hari Senin lagi dong, malah langsung ngeblok satu hari penuh per praktikum? Itu inisiatif kamu ubah sendiri? Kok bisa ngerasa lebih pas begitu?" | "Yang sehari buat masing-masing praktikum itu menarik. Itu nyambungnya sama cek Senin gimana?" |
+
+Replay ini hanya berisi satu pertanyaan terbuka tanpa tafsiran saya. Jawaban "kenapa lebih pas" dan "ubah sendiri" bisa muncul dari penjelasan G sendiri, tanpa saya arahkan.
+
+### Agreement, action, dan relationship outcome
+
+| Butir | Status |
+|---|---|
+| Kewajiban lapor G | **Ditutup resmi** dan diterima G ("aman cuyy, dengan senang hati") |
+| Kelanjutan Cek Senin | **Keputusan G:** dilanjutkan mandiri, hanya pada minggu yang diperkirakan berat, dengan batas minimum satu hari per praktikum |
+| Peran saya ke depan | Tidak ada lagi pengingat, checkpoint, atau permintaan laporan |
+| Izin dokumentasi | Diberikan G untuk seluruh rangkaian dan untuk dibaca satu pengamat |
+| Tindak lanjut yang masih terbuka | Nilai praktikum G belum keluar; saya tidak meminta G melaporkannya, karena kewajiban lapor sudah ditutup |
+
+**Keadaan relasi:** G menutup percakapan dengan "lu baik bet sma gw dh fr", dan G2 sebagai pembaca luar menilai G "kelihatan nyaman dan terbuka banget". Tiga minggu lapor yang lengkap, checkpoint yang dijawab dengan pilihan untuk lanjut, dan kesediaan G memberi izin menunjukkan kepercayaan yang terjaga. Satu hal yang tidak dapat saya buktikan adalah apakah G punya kritik yang tidak ia sampaikan.
+
+### AI critique
+
+AI (Claude) membantu menyusun rencana empat pertanyaan, membaca jawaban G, dan menyarankan pesan susulan. Dua kekeliruan dalam percakapan ini **berasal dari saran AI** dan saya pakai tanpa memeriksanya:
+
+| Saran AI | Masalah | Siapa yang menemukan |
+|---|---|---|
+| Tabel AI menafsirkan jawaban G sebagai "rancangan lama diganti satu hari penuh" | Tafsiran keliru; G menyebutnya batas minimum, bukan pengganti | G, dalam percakapan |
+| Contoh pesan susulan AI berisi tiga pertanyaan dalam satu kalimat, diawali asumsi "ga pake yang 10 menit senin lagi" | Tiga pertanyaan sekaligus, ditambah asumsi yang belum dicek | G2, sebagai pengamat |
+
+AI juga menyarankan agar umpan balik tidak digali lebih dari dua kali, dan saran itu saya terima karena sesuai dengan keadaan relasi. Keputusan G, izin G, dan masukan G2 sepenuhnya berasal dari mereka. AI tidak menulis atau mengubah satu pun jawaban mereka. Pesan kepada G saya tulis dengan kata-kata saya sendiri, tetapi arah pesannya mengikuti rencana dari AI, termasuk asumsi yang keliru tadi. Pelajarannya: saran AI tentang cara bertanya tetap perlu saya baca ulang seperti saya membaca kalimat saya sendiri, karena asumsi yang terselip di dalamnya akan terkirim atas nama saya.
+
+## Bagian V — Refleksi akhir
+
+**Perubahan yang terlihat.** Di Minggu 1 saya menulis bahwa kelompok saya membiarkan ambiguitas selama satu minggu karena canggung bertanya. Di capstone, ketika jawaban G tidak sesuai dugaan saya, saya menanyakannya langsung dan menerima koreksinya. Pola yang sama muncul berulang kali di semester ini:
+
+| Minggu | Dugaan saya | Siapa yang meluruskan |
+|---|---|---|
+| 6 | Mahasiswa lain mengorbankan praktikum yang sama dengan saya | G: ia mengorbankan praktikum yang berbeda |
+| 9 | G melewatkan langkah menentukan prioritas | G: prioritas sudah ditentukan, yang tertunda adalah mulai belajar |
+| 11 | Tim dokumen menunggu diagram skema | R: penyebabnya penundaan pribadi |
+| 12 | Sumber suara adalah "tetangga sebelah" pada pagi hari | Teman kos dan pemilik kos: jam berbeda, sumber belum diketahui |
+| 15 | G mengganti tindakan sepuluh menit dengan satu hari penuh | G: itu batas minimum, bukan pengganti |
+
+Kecenderungan menyimpulkan lebih dahulu belum hilang. Yang berubah adalah kecepatan saya mengenalinya dan kesediaan saya melepaskan dugaan itu begitu respons orang lain membantahnya. Rutinitas Cek Senin juga mengajarkan hal yang tidak saya duga di awal: solusi yang baik adalah solusi yang akhirnya diubah dan dimiliki orang yang menjalankannya.
+
+**Sasaran komunikasi berikutnya.**
+
+1. Satu pesan, satu pertanyaan, tanpa tafsiran saya di dalamnya, terutama ketika jawaban orang lain mengejutkan saya.
+2. Membaca ulang setiap saran AI tentang cara bertanya untuk mencari asumsi yang terselip sebelum mengirimnya.
+3. Mencari umpan balik dari pengamat luar sejak awal, bukan hanya dari pihak yang terlibat, karena orang terdekat cenderung menjawab "aman".
+
+## Checklist portofolio akhir
+
+- [x] Halaman pembuka menjelaskan sasaran pertumbuhan pribadi (Bagian I).
+- [x] Artefak mewakili lebih dari satu domain: diri, relasi dekat, profesional, kelompok, komunitas, publik, dan AI (Bagian II).
+- [x] Setiap artefak dilengkapi konteks, bukti kinerja nyata, dan refleksi di halaman mingguannya.
+- [x] Lima artefak memperlihatkan perbandingan sebelum dan sesudah umpan balik (Bagian III).
+- [x] Respons pihak lain mengubah rencana komunikasi: koreksi G atas tafsiran saya, dan masukan G2 yang menghasilkan replay.
+- [x] Kesepakatan dan penutupan percakapan jelas: kewajiban lapor ditutup, keputusan kelanjutan diambil G.
+- [x] Evaluasi menilai hasil tindakan sekaligus keadaan relasi.
+- [x] Identitas disamarkan dengan inisial; izin G untuk rangkaian Cek Senin dan pembacaan pengamat terdokumentasi. Izin pada minggu lain tercatat di halaman masing-masing sejauh diminta pada saat itu.
+- [x] Penggunaan AI diungkapkan, termasuk dua kekeliruan yang berasal dari saran AI.
+- [x] Capstone mengintegrasikan kompetensi lintas minggu: target (Minggu 6), interest (7), desire (9), agreement (10), dan penutupan (15).
+- [x] Refleksi akhir menyebut bukti pertumbuhan yang spesifik dan sasaran berikutnya.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Wewenang G atas waktu belajarnya dipegang sejak Minggu 6 sampai penutupan; character saya bergeser dari pengusul menjadi pihak yang melepaskan peran pengingat |
+| Objective & State | 4 | State awal yang menggantung (kesepakatan selesai tetapi belum ditutup) dikenali; objective penutupan, evaluasi, dan keputusan tercapai, dan ketidakpastian tentang umpan balik G dinyatakan terbuka |
+| Repertoire, Language & AI | 3 | Pertanyaan bertahap, pilihan terbuka, dan izin dirumuskan dengan baik; namun satu pesan memuat tiga pertanyaan dan asumsi keliru yang berasal dari saran AI dan terkirim tanpa diperiksa |
+| Response & Adaptation | 4 | Koreksi G diterima tanpa mempertahankan rancangan awal; masukan pengamat dipakai untuk menemukan sumber kekeliruan dan menghasilkan replay |
+| Agreement, Action & Relationship | 4 | Kewajiban ditutup secara eksplisit, keputusan kelanjutan beserta syaratnya milik G, izin terdokumentasi, dan keadaan relasi dinilai oleh pihak yang terlibat serta pengamat luar |
+
+**Total: 19/20 — Lanjut.**
