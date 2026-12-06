@@ -1,0 +1,71 @@
+---
+title: "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix"
+subtitle: "AI mengkritik dan menghitung, mahasiswa yang memutuskan"
+author: "Muhammad Daffa Aprilianto (Ketua Tim 12, Tema 06 AI for Academic Problem Solving)"
+date: "2026-12-06"
+lang: id
+format:
+  html:
+    toc: false
+    number-sections: false
+---
+
+## Abstrak
+
+Saat beberapa tenggat tugas besar menumpuk, mahasiswa cenderung langsung meminta chatbot AI memilihkan solusi. Paper ini memperkenalkan paket tahap Decide Tim 12 pada Tema 06, yang terdiri atas tiga artefak: K-P02 (konsep alternatif, keputusan, dan evaluasi nilai), S-P02 (prosedur decision matrix, uji sensitivitas, dan risiko di spreadsheet), serta P-P02 (prompt Solution Critic and Decision Support). Paket ini mengajarkan mahasiswa menyusun minimal tiga alternatif, menyetujui bobot sebelum memberi skor, menguji kestabilan peringkat, dan tetap memutuskan sendiri. Pada contoh kasus tumpukan tenggat dari C-P01, alternatif A tetap peringkat pertama pada kesepuluh variasi sensitivitas, sedangkan B dan C tidak bisa dibedakan dengan skor. Uji prompt menunjukkan AI sempat condong merekomendasikan, lalu diperbaiki bertahap hingga versi 0.3 setelah uji pengguna dan review Tim 01. Uji pengguna di luar tim menunjukkan konsep dapat dipahami, tetapi uji sensitivitas masih perlu contoh bertahap. Paper ini juga menjelaskan cara mencoba paket dalam 15–30 menit.
+
+**Kata kunci:** decision matrix, uji sensitivitas, prompt AI, PUDAL, integritas AI
+
+## Pendahuluan
+
+Tiga tugas besar jatuh di minggu yang sama, dan reaksi tercepat adalah mengetik "pilihkan saja solusinya" ke chatbot. AI memang bisa menjawab dengan yakin, tetapi ia tidak menanggung akibat pilihannya, dan mahasiswa tidak belajar menimbang.
+
+Paket Decide Tim 12 menargetkan mahasiswa S1 tingkat 1–2 agar mampu (1) membedakan alternatif dari kriteria, (2) menetapkan bobot sebelum memberi skor, (3) membaca uji sensitivitas untuk tahu apakah sebuah pilihan stabil, dan (4) memakai AI sebagai pengkritik, bukan pengambil keputusan.
+
+## Konteks masalah
+
+Memilih solusi tidak cukup dengan intuisi atau satu angka total. Perkiraan waktu manusia cenderung terlalu optimis (Buehler dkk., 1994), sehingga alternatif yang tampak ringan sering lebih berat dari dugaan. Skor berbobot juga bisa menipu bila selisihnya tipis; analisis keputusan multikriteria menganjurkan agar kestabilan peringkat diperiksa dengan mengubah bobot (Belton & Stewart, 2002). Di sisi lain, model bahasa besar dapat memberi jawaban meyakinkan tetapi keliru (Kasneci dkk., 2023). Tanpa prosedur yang jelas, mahasiswa mudah menyerahkan keputusan kepada AI.
+
+## Paket Decide sebagai solusi
+
+**Cara kerja.** K-P02 memberi konsepnya: alternatif berbeda dari kriteria, bobot disepakati lebih dulu, dan kualitas keputusan dibedakan dari hasilnya. S-P02 menerjemahkannya menjadi langkah di spreadsheet: tabel skor berbobot, sepuluh variasi sensitivitas (satu bobot diubah ±0,10 lalu semua bobot dinormalisasi), simulasi what-if, titik impas bobot, dan tabel risiko. P-P02 adalah prompt yang membuat AI mengkritik tiap alternatif, menawarkan bobot awal untuk disetujui, memberi templat matriks yang diisi pengguna, dan menolak memilihkan.
+
+**Bukti dari contoh kasus.** Pada contoh tumpukan tenggat dari C-P01 dengan empat alternatif (A peta beban kerja dan cek mingguan, B tenggat internal kelompok, C pengingat otomatis, D minta perpanjangan) serta bobot 0,35/0,25/0,15/0,15/0,10, totalnya A 4,30; C 3,80; B 3,75; D 2,20. A tetap peringkat pertama pada kesepuluh variasi, sedangkan peringkat kedua bergantian antara C (6 variasi) dan B (4 variasi). Artinya skor tidak bisa membedakan B dan C, sehingga keputusan memakai alasan kualitatif. Titik impas menunjukkan C baru menyusul A bila bobot Dampak turun ke sekitar 0,22. Reviewer Tim 01 menjalankan ulang langkah S-P02 di spreadsheet dan mendapat angka yang sama.
+
+**Bukti dari uji prompt dan pengguna.** P-P02 v0.1 menulis alternatif D "paling cocok dipakai sebagai cadangan darurat" dan menampilkan bobot tanpa meminta persetujuan. Versi 0.2 melarang kata penilai dan mewajibkan pertanyaan persetujuan bobot. Uji pengguna U07 menemukan AI masih menyodorkan satu alternatif lewat pertanyaan, lalu review Tim 01 menemukan bobot bisa negatif, tahap Learn memakai format Decide, dan satu akar penyebab hilang di ringkasan. Versi 0.3 memperbaiki semuanya dan diuji ulang dengan Claude dan Gemini. Uji pengguna U05 pada K-P02 menunjukkan konsep dapat dipahami, tetapi uji sensitivitas dan normalisasi bobot masih perlu contoh bertahap. Dua penguji di luar Tim 11 dan 12 yang memakai Agent Package (U03, U04) tetap memilih sendiri, walau U03 ragu membedakan skor 3 dan 4.
+
+**Batasan dan etika.** Angka contoh berasal dari satu kasus, uji prompt dijalankan sekali per skenario, dan patokan skor v0.3 belum diuji ke pengguna luar tim. Pengguna tetap wajib mencocokkan label [F] dengan ceritanya sendiri dan tidak menempelkan data pribadi.
+
+## Memulai dalam 15–30 menit
+
+1. Buka [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) dan baca contoh penerapan di K-P02.
+2. Tulis minimal tiga alternatif untuk masalah tenggatmu, termasuk satu yang sederhana.
+3. Tetapkan bobot lima kriteria, lalu isi skor 1–5 di spreadsheet mengikuti S-P02.
+4. Tempel prompt P-P02 v0.3 ke chatbot untuk meminta kritik dan uji sensitivitas, lalu putuskan sendiri.
+5. Kirim temuan atau saran lewat Issue atau Pull Request di repositori kelas.
+
+## Penutup dan refleksi integritas AI
+
+Paket Decide tidak menjanjikan keputusan yang selalu benar. Nilainya ada pada keputusan yang alasannya jelas, kestabilannya diuji, dan bisa diperbaiki. Sebagai ketua Tim 12, saya mengintegrasikan pekerjaan anggota ke satu Pull Request, memeriksa konsistensi angka antarartefak, dan menyiapkan kerangka showcase. Pelajaran terbesar bagi saya: kegagalan yang tercatat jujur, seperti AI yang sempat condong merekomendasikan, justru menjadi bahan perbaikan paling berguna.
+
+## Daftar pustaka
+
+Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. https://doi.org/10.1007/978-1-4615-1495-4
+
+Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366
+
+Kasneci, E., dkk. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. https://doi.org/10.1016/j.lindif.2023.102274
+
+## Catatan atribusi AI
+
+Draf paper ini disusun dengan bantuan Claude. Penulis memeriksa setiap angka dan klaim terhadap file di PR #28 (K-P02, S-P02, P-P02, dan showcase-tim-12.md), mencocokkan referensi dengan daftar referensi terverifikasi di K-P02, K-P01, dan S-P01, serta menyunting bahasa dan isi akhir.
+
+## Pemetaan TAIDA
+
+| Unsur | Bagian paper | Isi utama |
+|---|---|---|
+| Attention | Pendahuluan | Godaan meminta AI "pilihkan saja" saat tenggat menumpuk |
+| Target | Pendahuluan | Empat kemampuan memilih solusi bagi mahasiswa S1 tingkat 1–2 |
+| Interest | Konteks masalah | Estimasi optimis, skor tipis yang menipu, dan risiko jawaban AI |
+| Desire | Paket Decide sebagai solusi | Cara kerja K/S/P-P02, bukti contoh kasus, uji prompt dan pengguna, batasan |
+| Action | Memulai dalam 15–30 menit | Lima langkah mencoba dan memberi umpan balik |

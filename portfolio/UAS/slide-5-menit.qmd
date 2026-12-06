@@ -1,0 +1,108 @@
+---
+title: "Paket Decide Tema 06"
+subtitle: "AI mengkritik dan menghitung, mahasiswa yang memutuskan"
+author: "Muhammad Daffa Aprilianto · Ketua Tim 12"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    theme: default
+---
+
+## Tenggat menumpuk, AI langsung memilihkan?
+
+```{mermaid}
+flowchart LR
+  A["Sekarang: tiga tenggat bertumpuk"] --> B["Gap: minta AI memilihkan"]
+  B --> C["Target: pilihan berbukti milik sendiri"]
+```
+
+- Tiga tugas besar jatuh di minggu yang sama
+- Godaan pertama: ketik "pilihkan saja solusinya"
+- Target: bobot dulu, baru skor
+- Target: uji kestabilan, lalu putuskan sendiri
+
+::: {.notes}
+Bayangkan tiga tugas besar jatuh di minggu yang sama. Reaksi paling cepat adalah membuka chatbot dan mengetik pilihkan saja solusinya. AI bisa menjawab dengan yakin, tetapi ia tidak menanggung akibat pilihannya, dan kita tidak belajar menimbang. Itulah gap yang ingin ditutup oleh paket tahap Decide dari Tim 12. Targetnya untuk mahasiswa tingkat satu dan dua. Setelah memakai paket ini, mahasiswa bisa membedakan alternatif dari kriteria, menetapkan bobot sebelum memberi skor, membaca uji sensitivitas untuk tahu apakah pilihannya stabil, dan memakai AI sebagai pengkritik, bukan pengambil keputusan. Paketnya terdiri atas tiga artefak: K-P02 untuk konsep, S-P02 untuk langkah di spreadsheet, dan P-P02 untuk prompt. Ketiganya saya gabungkan sebagai satu paket di Pull Request tim. Di slide berikutnya kita lihat kenapa memilih solusi tidak cukup dengan intuisi.
+:::
+
+## Kenapa intuisi dan satu angka tidak cukup
+
+```{mermaid}
+flowchart TD
+  A["Memilih solusi"] --> B["AI Sembarangan"]
+  A --> C["Triune Intelligence"]
+  B --> D["Pilihan dari mesin tanpa alasan"]
+  C --> E["Bobot disetujui, skor diisi sendiri"]
+  E --> F["Kestabilan diuji, keputusan berbukti"]
+```
+
+- Perkiraan waktu cenderung terlalu optimis
+- Selisih skor tipis bisa menipu
+- AI bisa meyakinkan sekaligus keliru
+- Tanpa prosedur, keputusan pindah ke mesin
+
+::: {.notes}
+Ada tiga alasan memilih solusi tidak cukup dengan intuisi atau satu angka total. Pertama, Buehler dan rekan tahun 1994 menunjukkan perkiraan waktu manusia cenderung terlalu optimis, sehingga alternatif yang tampak ringan sering lebih berat dari dugaan. Kedua, skor berbobot bisa menipu kalau selisihnya tipis. Belton dan Stewart menganjurkan kestabilan peringkat diperiksa dengan mengubah bobot. Ketiga, Kasneci dan rekan tahun 2023 mencatat model bahasa besar bisa menjawab dengan meyakinkan tetapi keliru. Jalur kiri di diagram adalah AI sembarangan: pilihan datang dari mesin tanpa alasan yang bisa diperiksa. Kami memilih jalur kanan. Bobot disetujui dulu, skor diisi sendiri, kestabilan diuji, dan keputusan tetap milik mahasiswa. Bedanya bukan pada seberapa canggih AI-nya, tetapi pada siapa yang memegang keputusan. Prosedur inilah yang diajarkan paket Decide.
+:::
+
+## Paket Decide: konsep, spreadsheet, prompt
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant S as Spreadsheet S-P02
+  participant P as Prompt P-P02
+  M->>P: Alternatif dan akar penyebab
+  P->>M: Kritik dan bobot awal untuk disetujui
+  M->>S: Skor 1-5 dan bobot disepakati
+  S->>M: Total dan 10 variasi sensitivitas
+  M->>M: Putuskan sendiri dengan alasan
+```
+
+- K-P02: alternatif berbeda dari kriteria
+- S-P02: skor berbobot, sensitivitas, what-if, risiko
+- P-P02: AI mengkritik, menolak memilihkan
+- Ketua: integrasi ke satu PR (#28)
+
+::: {.notes}
+Paket ini bekerja dalam tiga lapis. K-P02 memberi konsepnya: alternatif berbeda dari kriteria, bobot disepakati lebih dulu, dan kualitas keputusan dibedakan dari hasilnya. S-P02 menerjemahkannya ke langkah di spreadsheet: tabel skor berbobot, sepuluh variasi sensitivitas dengan normalisasi, simulasi what-if, titik impas bobot, dan tabel risiko. P-P02 adalah prompt yang membuat AI mengkritik tiap alternatif, menawarkan bobot awal untuk disetujui, memberi templat matriks kosong, dan menolak memilihkan. Alurnya seperti di diagram. Mahasiswa memberi alternatif, AI mengkritik dan menawarkan bobot, mahasiswa mengisi skor di spreadsheet, lalu membaca total dan sensitivitas sebelum memutuskan sendiri. Peran saya sebagai ketua adalah menyatukan ketiga artefak ini ke satu Pull Request dan memeriksa konsistensi angkanya. Misalnya, total skor dan hasil sensitivitas di S-P02 harus sama dengan yang dikutip K-P02 dan showcase.
+:::
+
+## Bukti dan batasannya
+
+```{mermaid}
+flowchart TD
+  A["Contoh kasus C-P01"] --> B["A peringkat 1 di 10 variasi"]
+  A --> C["B dan C tidak terbedakan"]
+  D["Uji P-P02"] --> E["v0.1 condong merekomendasikan"]
+  E --> F["v0.3 diperbaiki setelah U07 dan Tim 01"]
+  G["Uji U05: sensitivitas perlu contoh"]
+```
+
+- A unggul stabil, B dan C setara skor
+- Tim 01 menghitung ulang: angka sama
+- v0.1 sempat condong merekomendasikan alternatif
+- Batas: satu kasus, uji sekali per skenario
+
+::: {.notes}
+Sekarang buktinya. Pada contoh kasus tumpukan tenggat dari C-P01, totalnya A 4,30, C 3,80, B 3,75, dan D 2,20. A tetap peringkat pertama di kesepuluh variasi sensitivitas, sedangkan B dan C bergantian di peringkat kedua, jadi skor tidak bisa membedakan keduanya. Reviewer Tim 01 menghitung ulang di spreadsheet dan hasilnya sama. Untuk prompt, kegagalannya kami catat. Versi 0.1 menyebut alternatif D paling cocok sebagai cadangan darurat. Versi 0.2 melarang kata penilai, tetapi uji pengguna U07 menemukan AI masih menyodorkan satu alternatif lewat pertanyaan. Versi 0.3 memperbaikinya bersama tiga temuan review Tim 01. Uji U05 menunjukkan bagian sensitivitas masih perlu contoh bertahap. Batasannya: angka dari satu kasus dan tiap skenario diuji sekali, jadi hasil ini belum bisa digeneralisasi. Karena itu pemeriksaan manusia tetap wajib.
+:::
+
+## Mulai dalam 15 menit
+
+```{mermaid}
+flowchart LR
+  A["Buka PR 28"] --> B["Coba dengan masalahmu"]
+  B --> C["Verifikasi bobot dan sensitivitas"]
+  C --> D["Umpan balik lewat Issue"]
+```
+
+- Baca contoh penerapan di K-P02
+- Tulis tiga alternatif dan lima kriteria berbobot
+- Isi skor di spreadsheet, minta kritik P-P02
+- Kirim temuan lewat Issue atau Pull Request
+
+::: {.notes}
+Cara mencobanya hanya butuh sekitar lima belas sampai tiga puluh menit. Pertama, buka Pull Request nomor 28 di repositori kelas dan baca contoh penerapan di K-P02. Kedua, tulis minimal tiga alternatif untuk masalah tenggatmu sendiri, termasuk satu yang sederhana. Ketiga, tetapkan bobot lima kriteria, lalu isi skor satu sampai lima di spreadsheet mengikuti langkah S-P02. Keempat, tempel prompt P-P02 versi 0.3 ke chatbot untuk meminta kritik dan uji sensitivitas, lalu putuskan sendiri. Kalau selisih skormu tipis, pakai alasan kualitatif. Jangan lupa cek label fakta yang diberikan AI. Terakhir, kirim temuan atau saran lewat Issue atau Pull Request. Semakin banyak yang mencoba, semakin cepat kami tahu bagian mana yang perlu diperbaiki. Paket ini tidak menjanjikan keputusan selalu benar, tetapi keputusan yang punya alasan dan bisa diperbaiki. Terima kasih.
+:::
