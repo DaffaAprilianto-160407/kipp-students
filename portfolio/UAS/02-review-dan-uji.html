@@ -295,14 +295,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> K-P02, S-P02, P-P02, dan <code>showcase-tim-12.md</code> di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a>. Validator <code>check_artifacts.py</code>, <code>build_catalog.py</code>, dan <code>check_portal.py</code> lulus (PASS) pada branch tim; pemeriksaan GitHub Actions di PR tidak berjalan (“Workflow runs completed with no jobs”).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,20 +307,53 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim ke Tim 12 (K-P02)</td>
+<td>Fargudd (Tim 01), 6 Des 2026, <em>request changes</em>: sisa placeholder template, satu penanda TODO Tim 11, status yang bertentangan, angka kasus perlu sumber; saran frasa “kesepuluh variasi yang diuji”.</td>
+<td>Sebagian temuan merujuk ke template di <code>main</code> yang tampil sebagai baris terhapus. Tanggapan dan perbaikan sedang dikerjakan Akmal.</td>
+<td>Akmal · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+</tr>
+<tr class="even">
+<td>Review lintas tim ke Tim 12 (S-P02)</td>
+<td>AgastyaTristan (Tim 01), 6 Des 2026: menjalankan ulang langkah 3–8 dan angkanya cocok; dua penanda TODO Tim 11 masih ada; catatan AI perlu menyebut uji pengguna yang terbatas.</td>
+<td>Tanggapan dan perbaikan sedang dikerjakan Owen.</td>
+<td>Owen · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+</tr>
+<tr class="odd">
+<td>Review lintas tim ke Tim 12 (P-P02)</td>
+<td>justbanu (Tim 01), 6 Des 2026: cegah bobot negatif di sensitivitas, format khusus tahap Learn, pertahankan akar penyebab nomor 3.</td>
+<td>Diperbaiki di P-P02 v0.3 dan diuji ulang dengan Claude dan Gemini (<a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/84f1d90">commit 84f1d90</a>).</td>
+<td>Aqila · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+</tr>
+<tr class="even">
+<td>Review lintas tim ke C-P01</td>
+<td>rosianna-maria (Tim 01).</td>
+<td>[Lengkapi ringkasan temuan dan tanggapan setelah dibaca.]</td>
+<td>Tim 11+12 · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/35">PR #35</a></td>
+</tr>
+<tr class="odd">
+<td>Review Tim 12 ke Tim 11</td>
+<td>Daffa ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/7">#7</a> (status artefak Tim 12 usang, kendala “ritme anggota kelompok”, bukti uji luar tim), Akmal ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/8">#8</a>, Aqila ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/30">#30</a>, Owen ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/31">#31</a>, Davin ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/35">#35</a>.</td>
+<td>Tim 11 merevisi #8, #30, dan #31; Aqila menyetujui #30 setelah keempat temuannya diperbaiki. Daffa juga memposting usulan penyelarasan tahap D di #7 (dicek bersama Aqila).</td>
+<td>Seluruh anggota Tim 12</td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>U03 dan U04 (mahasiswa S1 tingkat 2 di luar Tim 11 dan 12) memakai Agent Package untuk masalah tenggat sendiri: keputusan tetap di pengguna; U03 ragu membedakan skor 3 dan 4 dan ringkasannya tidak memuat uji sensitivitas. U05 (Tim 09) mengerjakan latihan K-P02: konsep dipahami, sensitivitas dan normalisasi perlu contoh bertahap. U07 memakai P-P02 v0.2: AI masih menyodorkan satu alternatif lewat pertanyaan.</td>
+<td>Temuan U07 ditindaklanjuti di P-P02 v0.3. Temuan U03–U05 dicatat sebagai usulan revisi. Batas: satu penguji per artefak, sekali uji; uji S-P02 (U06) belum dilakukan.</td>
+<td>Davin (U03, U04), Akmal (U05), Aqila (U07) · <code>showcase-tim-12.md</code>, K-P02, P-P02 di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<p><strong>Sumber yang diperiksa:</strong> referensi artefak dicek ke sumber aslinya oleh pemilik artefak; angka contoh kasus (total skor, sensitivitas, selisih U03/U04) dihitung ulang oleh Tim 12 dan oleh reviewer Tim 01.</p>
+<p><strong>Deklarasi AI (Daffa):</strong></p>
+<ul>
+<li><strong>Alat:</strong> Claude (Anthropic).</li>
+<li><strong>Tujuan:</strong> memahami alur GitHub (fork, branch, PR, sync), menyusun draf pesan koordinasi, draf review untuk PR Tim 11, perbandingan tahap D Agent Package dengan P-P02, serta draf paper dan slide.</li>
+<li><strong>Keluaran yang dipakai:</strong> draf review #7, draf komentar usulan tahap D, draf paper dan slide, setelah saya baca dan cek.</li>
+<li><strong>Keluaran yang ditolak atau dikoreksi:</strong> satu temuan di draf review C-P01 ternyata keliru dan dikoreksi Davin setelah ia mengecek <code>showcase-tim-12.md</code>; draf usulan tahap D dikoreksi Aqila (definisi label [H] dan daftar kata penilai); penilaian awal AI terhadap data Tim 11 saya minta diperbaiki agar tidak menyimpulkan tanpa bukti.</li>
+<li><strong>Pemeriksaan manusia:</strong> temuan review saya cocokkan sendiri dengan nomor baris di file asli; isi paper dan slide saya cocokkan dengan file di PR #28.</li>
+<li><strong>Keterbatasan:</strong> sebagian pemeriksaan bergantung pada salinan halaman GitHub yang bisa tertinggal, sehingga status review saya pastikan ulang langsung di GitHub.</li>
+</ul>
 
 
 
