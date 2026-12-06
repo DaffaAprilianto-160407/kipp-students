@@ -2142,6 +2142,41 @@
     "text": "Bobot dan nilai akhir UTS\n\n\n\nKomponen\nBobot\nNilai komponen\n\n\n\n\nMakalah pra-UTS (paper.qmd)\n10%\nNilai dosen pada skala 0–100\n\n\nSesi 1\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 2b\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3a\n18%\nJumlah enam skor / 24 × 100\n\n\nSesi 3b\n18%\nJumlah enam skor / 24 × 100\n\n\nTotal\n100%\n\n\n\n\nNilai akhir UTS = 0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b), dengan seluruh nilai komponen pada skala 0–100. Bobot ini berlaku di dalam nilai UTS.\nNilai sesi hanya dihitung jika keenam skor sah tersedia. BT berarti belum dapat ditetapkan, bukan nol; komponen yang belum tersedia atau belum dapat dinilai tidak dianggap nol dan bobotnya tidak dinormalisasi ulang. Nilai akhir ditulis Belum dihitung sampai nilai makalah dan kelima sesi tersedia.\nRata-rata sesi 2a/2b dan 3a/3b boleh ditampilkan sebagai ringkasan Kasus 2 dan 3. Kontribusi Kasus 1 adalah 18%, Kasus 2 adalah 36%, dan Kasus 3 adalah 36%; ringkasan kasus tidak dihitung lagi sebagai komponen tambahan.\nRubrik makalah belum ditetapkan dalam dokumen ini. Gunakan nilai makalah dari dosen atau rubrik makalah resmi bila tersedia; jangan menerapkan rubrik performance enam dimensi pada makalah atau mengarang skor. Semua usulan skor AI memerlukan moderasi dosen."
   },
   {
+    "objectID": "portfolio/UAS/slide-5-menit.html#tenggat-menumpuk-ai-langsung-memilihkan",
+    "href": "portfolio/UAS/slide-5-menit.html#tenggat-menumpuk-ai-langsung-memilihkan",
+    "title": "Paket Decide Tema 06",
+    "section": "Tenggat menumpuk, AI langsung memilihkan?",
+    "text": "Tenggat menumpuk, AI langsung memilihkan?\n\n\n\n\n\n\n\n\n\n\n\n\nTiga tugas besar jatuh di minggu yang sama\nGodaan pertama: ketik “pilihkan saja solusinya”\nTarget: bobot dulu, baru skor\nTarget: uji kestabilan, lalu putuskan sendiri\n\n\nBayangkan tiga tugas besar jatuh di minggu yang sama. Reaksi paling cepat adalah membuka chatbot dan mengetik pilihkan saja solusinya. AI bisa menjawab dengan yakin, tetapi ia tidak menanggung akibat pilihannya, dan kita tidak belajar menimbang. Itulah gap yang ingin ditutup oleh paket tahap Decide dari Tim 12. Targetnya untuk mahasiswa tingkat satu dan dua. Setelah memakai paket ini, mahasiswa bisa membedakan alternatif dari kriteria, menetapkan bobot sebelum memberi skor, membaca uji sensitivitas untuk tahu apakah pilihannya stabil, dan memakai AI sebagai pengkritik, bukan pengambil keputusan. Paketnya terdiri atas tiga artefak: K-P02 untuk konsep, S-P02 untuk langkah di spreadsheet, dan P-P02 untuk prompt. Ketiganya saya gabungkan sebagai satu paket di Pull Request tim. Di slide berikutnya kita lihat kenapa memilih solusi tidak cukup dengan intuisi."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-5-menit.html#kenapa-intuisi-dan-satu-angka-tidak-cukup",
+    "href": "portfolio/UAS/slide-5-menit.html#kenapa-intuisi-dan-satu-angka-tidak-cukup",
+    "title": "Paket Decide Tema 06",
+    "section": "Kenapa intuisi dan satu angka tidak cukup",
+    "text": "Kenapa intuisi dan satu angka tidak cukup\n\n\n\n\n\n\n\n\n\n\n\n\nPerkiraan waktu cenderung terlalu optimis\nSelisih skor tipis bisa menipu\nAI bisa meyakinkan sekaligus keliru\nTanpa prosedur, keputusan pindah ke mesin\n\n\nAda tiga alasan memilih solusi tidak cukup dengan intuisi atau satu angka total. Pertama, Buehler dan rekan tahun 1994 menunjukkan perkiraan waktu manusia cenderung terlalu optimis, sehingga alternatif yang tampak ringan sering lebih berat dari dugaan. Kedua, skor berbobot bisa menipu kalau selisihnya tipis. Belton dan Stewart menganjurkan kestabilan peringkat diperiksa dengan mengubah bobot. Ketiga, Kasneci dan rekan tahun 2023 mencatat model bahasa besar bisa menjawab dengan meyakinkan tetapi keliru. Jalur kiri di diagram adalah AI sembarangan: pilihan datang dari mesin tanpa alasan yang bisa diperiksa. Kami memilih jalur kanan. Bobot disetujui dulu, skor diisi sendiri, kestabilan diuji, dan keputusan tetap milik mahasiswa. Bedanya bukan pada seberapa canggih AI-nya, tetapi pada siapa yang memegang keputusan. Prosedur inilah yang diajarkan paket Decide."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-5-menit.html#paket-decide-konsep-spreadsheet-prompt",
+    "href": "portfolio/UAS/slide-5-menit.html#paket-decide-konsep-spreadsheet-prompt",
+    "title": "Paket Decide Tema 06",
+    "section": "Paket Decide: konsep, spreadsheet, prompt",
+    "text": "Paket Decide: konsep, spreadsheet, prompt\n\n\n\n\n\n\n\n\n\n\n\n\nK-P02: alternatif berbeda dari kriteria\nS-P02: skor berbobot, sensitivitas, what-if, risiko\nP-P02: AI mengkritik, menolak memilihkan\nKetua: integrasi ke satu PR (#28)\n\n\nPaket ini bekerja dalam tiga lapis. K-P02 memberi konsepnya: alternatif berbeda dari kriteria, bobot disepakati lebih dulu, dan kualitas keputusan dibedakan dari hasilnya. S-P02 menerjemahkannya ke langkah di spreadsheet: tabel skor berbobot, sepuluh variasi sensitivitas dengan normalisasi, simulasi what-if, titik impas bobot, dan tabel risiko. P-P02 adalah prompt yang membuat AI mengkritik tiap alternatif, menawarkan bobot awal untuk disetujui, memberi templat matriks kosong, dan menolak memilihkan. Alurnya seperti di diagram. Mahasiswa memberi alternatif, AI mengkritik dan menawarkan bobot, mahasiswa mengisi skor di spreadsheet, lalu membaca total dan sensitivitas sebelum memutuskan sendiri. Peran saya sebagai ketua adalah menyatukan ketiga artefak ini ke satu Pull Request dan memeriksa konsistensi angkanya. Misalnya, total skor dan hasil sensitivitas di S-P02 harus sama dengan yang dikutip K-P02 dan showcase."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-5-menit.html#bukti-dan-batasannya",
+    "href": "portfolio/UAS/slide-5-menit.html#bukti-dan-batasannya",
+    "title": "Paket Decide Tema 06",
+    "section": "Bukti dan batasannya",
+    "text": "Bukti dan batasannya\n\n\n\n\n\n\n\n\n\n\n\n\nA unggul stabil, B dan C setara skor\nTim 01 menghitung ulang: angka sama\nv0.1 sempat condong merekomendasikan alternatif\nBatas: satu kasus, uji sekali per skenario\n\n\nSekarang buktinya. Pada contoh kasus tumpukan tenggat dari C-P01, totalnya A 4,30, C 3,80, B 3,75, dan D 2,20. A tetap peringkat pertama di kesepuluh variasi sensitivitas, sedangkan B dan C bergantian di peringkat kedua, jadi skor tidak bisa membedakan keduanya. Reviewer Tim 01 menghitung ulang di spreadsheet dan hasilnya sama. Untuk prompt, kegagalannya kami catat. Versi 0.1 menyebut alternatif D paling cocok sebagai cadangan darurat. Versi 0.2 melarang kata penilai, tetapi uji pengguna U07 menemukan AI masih menyodorkan satu alternatif lewat pertanyaan. Versi 0.3 memperbaikinya bersama tiga temuan review Tim 01. Uji U05 menunjukkan bagian sensitivitas masih perlu contoh bertahap. Batasannya: angka dari satu kasus dan tiap skenario diuji sekali, jadi hasil ini belum bisa digeneralisasi. Karena itu pemeriksaan manusia tetap wajib."
+  },
+  {
+    "objectID": "portfolio/UAS/slide-5-menit.html#mulai-dalam-15-menit",
+    "href": "portfolio/UAS/slide-5-menit.html#mulai-dalam-15-menit",
+    "title": "Paket Decide Tema 06",
+    "section": "Mulai dalam 15 menit",
+    "text": "Mulai dalam 15 menit\n\n\n\n\n\n\n\n\n\n\n\n\nBaca contoh penerapan di K-P02\nTulis tiga alternatif dan lima kriteria berbobot\nIsi skor di spreadsheet, minta kritik P-P02\nKirim temuan lewat Issue atau Pull Request\n\n\nCara mencobanya hanya butuh sekitar lima belas sampai tiga puluh menit. Pertama, buka Pull Request nomor 28 di repositori kelas dan baca contoh penerapan di K-P02. Kedua, tulis minimal tiga alternatif untuk masalah tenggatmu sendiri, termasuk satu yang sederhana. Ketiga, tetapkan bobot lima kriteria, lalu isi skor satu sampai lima di spreadsheet mengikuti langkah S-P02. Keempat, tempel prompt P-P02 versi 0.3 ke chatbot untuk meminta kritik dan uji sensitivitas, lalu putuskan sendiri. Kalau selisih skormu tipis, pakai alasan kualitatif. Jangan lupa cek label fakta yang diberikan AI. Terakhir, kirim temuan atau saran lewat Issue atau Pull Request. Semakin banyak yang mencoba, semakin cepat kami tahu bagian mana yang perlu diperbaiki. Paket ini tidak menjanjikan keputusan selalu benar, tetapi keputusan yang punya alasan dan bisa diperbaiki. Terima kasih."
+  },
+  {
     "objectID": "portfolio/UAS/index.html",
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
@@ -6214,6 +6249,76 @@
     "title": "Refleksi Individual",
     "section": "[Nama — NIM]",
     "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html",
+    "href": "portfolio/UAS/paper-taida.html",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "",
+    "text": "Saat beberapa tenggat tugas besar menumpuk, mahasiswa cenderung langsung meminta chatbot AI memilihkan solusi. Paper ini memperkenalkan paket tahap Decide Tim 12 pada Tema 06, yang terdiri atas tiga artefak: K-P02 (konsep alternatif, keputusan, dan evaluasi nilai), S-P02 (prosedur decision matrix, uji sensitivitas, dan risiko di spreadsheet), serta P-P02 (prompt Solution Critic and Decision Support). Paket ini mengajarkan mahasiswa menyusun minimal tiga alternatif, menyetujui bobot sebelum memberi skor, menguji kestabilan peringkat, dan tetap memutuskan sendiri. Pada contoh kasus tumpukan tenggat dari C-P01, alternatif A tetap peringkat pertama pada kesepuluh variasi sensitivitas, sedangkan B dan C tidak bisa dibedakan dengan skor. Uji prompt menunjukkan AI sempat condong merekomendasikan, lalu diperbaiki bertahap hingga versi 0.3 setelah uji pengguna dan review Tim 01. Uji pengguna di luar tim menunjukkan konsep dapat dipahami, tetapi uji sensitivitas masih perlu contoh bertahap. Paper ini juga menjelaskan cara mencoba paket dalam 15–30 menit.\nKata kunci: decision matrix, uji sensitivitas, prompt AI, PUDAL, integritas AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#abstrak",
+    "href": "portfolio/UAS/paper-taida.html#abstrak",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "",
+    "text": "Saat beberapa tenggat tugas besar menumpuk, mahasiswa cenderung langsung meminta chatbot AI memilihkan solusi. Paper ini memperkenalkan paket tahap Decide Tim 12 pada Tema 06, yang terdiri atas tiga artefak: K-P02 (konsep alternatif, keputusan, dan evaluasi nilai), S-P02 (prosedur decision matrix, uji sensitivitas, dan risiko di spreadsheet), serta P-P02 (prompt Solution Critic and Decision Support). Paket ini mengajarkan mahasiswa menyusun minimal tiga alternatif, menyetujui bobot sebelum memberi skor, menguji kestabilan peringkat, dan tetap memutuskan sendiri. Pada contoh kasus tumpukan tenggat dari C-P01, alternatif A tetap peringkat pertama pada kesepuluh variasi sensitivitas, sedangkan B dan C tidak bisa dibedakan dengan skor. Uji prompt menunjukkan AI sempat condong merekomendasikan, lalu diperbaiki bertahap hingga versi 0.3 setelah uji pengguna dan review Tim 01. Uji pengguna di luar tim menunjukkan konsep dapat dipahami, tetapi uji sensitivitas masih perlu contoh bertahap. Paper ini juga menjelaskan cara mencoba paket dalam 15–30 menit.\nKata kunci: decision matrix, uji sensitivitas, prompt AI, PUDAL, integritas AI"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#pendahuluan",
+    "href": "portfolio/UAS/paper-taida.html#pendahuluan",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Pendahuluan",
+    "text": "Pendahuluan\nTiga tugas besar jatuh di minggu yang sama, dan reaksi tercepat adalah mengetik “pilihkan saja solusinya” ke chatbot. AI memang bisa menjawab dengan yakin, tetapi ia tidak menanggung akibat pilihannya, dan mahasiswa tidak belajar menimbang.\nPaket Decide Tim 12 menargetkan mahasiswa S1 tingkat 1–2 agar mampu (1) membedakan alternatif dari kriteria, (2) menetapkan bobot sebelum memberi skor, (3) membaca uji sensitivitas untuk tahu apakah sebuah pilihan stabil, dan (4) memakai AI sebagai pengkritik, bukan pengambil keputusan."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#konteks-masalah",
+    "href": "portfolio/UAS/paper-taida.html#konteks-masalah",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Konteks masalah",
+    "text": "Konteks masalah\nMemilih solusi tidak cukup dengan intuisi atau satu angka total. Perkiraan waktu manusia cenderung terlalu optimis (Buehler dkk., 1994), sehingga alternatif yang tampak ringan sering lebih berat dari dugaan. Skor berbobot juga bisa menipu bila selisihnya tipis; analisis keputusan multikriteria menganjurkan agar kestabilan peringkat diperiksa dengan mengubah bobot (Belton & Stewart, 2002). Di sisi lain, model bahasa besar dapat memberi jawaban meyakinkan tetapi keliru (Kasneci dkk., 2023). Tanpa prosedur yang jelas, mahasiswa mudah menyerahkan keputusan kepada AI."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#paket-decide-sebagai-solusi",
+    "href": "portfolio/UAS/paper-taida.html#paket-decide-sebagai-solusi",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Paket Decide sebagai solusi",
+    "text": "Paket Decide sebagai solusi\nCara kerja. K-P02 memberi konsepnya: alternatif berbeda dari kriteria, bobot disepakati lebih dulu, dan kualitas keputusan dibedakan dari hasilnya. S-P02 menerjemahkannya menjadi langkah di spreadsheet: tabel skor berbobot, sepuluh variasi sensitivitas (satu bobot diubah ±0,10 lalu semua bobot dinormalisasi), simulasi what-if, titik impas bobot, dan tabel risiko. P-P02 adalah prompt yang membuat AI mengkritik tiap alternatif, menawarkan bobot awal untuk disetujui, memberi templat matriks yang diisi pengguna, dan menolak memilihkan.\nBukti dari contoh kasus. Pada contoh tumpukan tenggat dari C-P01 dengan empat alternatif (A peta beban kerja dan cek mingguan, B tenggat internal kelompok, C pengingat otomatis, D minta perpanjangan) serta bobot 0,35/0,25/0,15/0,15/0,10, totalnya A 4,30; C 3,80; B 3,75; D 2,20. A tetap peringkat pertama pada kesepuluh variasi, sedangkan peringkat kedua bergantian antara C (6 variasi) dan B (4 variasi). Artinya skor tidak bisa membedakan B dan C, sehingga keputusan memakai alasan kualitatif. Titik impas menunjukkan C baru menyusul A bila bobot Dampak turun ke sekitar 0,22. Reviewer Tim 01 menjalankan ulang langkah S-P02 di spreadsheet dan mendapat angka yang sama.\nBukti dari uji prompt dan pengguna. P-P02 v0.1 menulis alternatif D “paling cocok dipakai sebagai cadangan darurat” dan menampilkan bobot tanpa meminta persetujuan. Versi 0.2 melarang kata penilai dan mewajibkan pertanyaan persetujuan bobot. Uji pengguna U07 menemukan AI masih menyodorkan satu alternatif lewat pertanyaan, lalu review Tim 01 menemukan bobot bisa negatif, tahap Learn memakai format Decide, dan satu akar penyebab hilang di ringkasan. Versi 0.3 memperbaiki semuanya dan diuji ulang dengan Claude dan Gemini. Uji pengguna U05 pada K-P02 menunjukkan konsep dapat dipahami, tetapi uji sensitivitas dan normalisasi bobot masih perlu contoh bertahap. Dua penguji di luar Tim 11 dan 12 yang memakai Agent Package (U03, U04) tetap memilih sendiri, walau U03 ragu membedakan skor 3 dan 4.\nBatasan dan etika. Angka contoh berasal dari satu kasus, uji prompt dijalankan sekali per skenario, dan patokan skor v0.3 belum diuji ke pengguna luar tim. Pengguna tetap wajib mencocokkan label [F] dengan ceritanya sendiri dan tidak menempelkan data pribadi."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#memulai-dalam-1530-menit",
+    "href": "portfolio/UAS/paper-taida.html#memulai-dalam-1530-menit",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Memulai dalam 15–30 menit",
+    "text": "Memulai dalam 15–30 menit\n\nBuka PR #28 dan baca contoh penerapan di K-P02.\nTulis minimal tiga alternatif untuk masalah tenggatmu, termasuk satu yang sederhana.\nTetapkan bobot lima kriteria, lalu isi skor 1–5 di spreadsheet mengikuti S-P02.\nTempel prompt P-P02 v0.3 ke chatbot untuk meminta kritik dan uji sensitivitas, lalu putuskan sendiri.\nKirim temuan atau saran lewat Issue atau Pull Request di repositori kelas."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#penutup-dan-refleksi-integritas-ai",
+    "href": "portfolio/UAS/paper-taida.html#penutup-dan-refleksi-integritas-ai",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Penutup dan refleksi integritas AI",
+    "text": "Penutup dan refleksi integritas AI\nPaket Decide tidak menjanjikan keputusan yang selalu benar. Nilainya ada pada keputusan yang alasannya jelas, kestabilannya diuji, dan bisa diperbaiki. Sebagai ketua Tim 12, saya mengintegrasikan pekerjaan anggota ke satu Pull Request, memeriksa konsistensi angka antarartefak, dan menyiapkan kerangka showcase. Pelajaran terbesar bagi saya: kegagalan yang tercatat jujur, seperti AI yang sempat condong merekomendasikan, justru menjadi bahan perbaikan paling berguna."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#daftar-pustaka",
+    "href": "portfolio/UAS/paper-taida.html#daftar-pustaka",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Daftar pustaka",
+    "text": "Daftar pustaka\nBelton, V., & Stewart, T. J. (2002). Multiple criteria decision analysis: An integrated approach. Springer. https://doi.org/10.1007/978-1-4615-1495-4\nBuehler, R., Griffin, D., & Ross, M. (1994). Exploring the “planning fallacy”: Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366–381. https://doi.org/10.1037/0022-3514.67.3.366\nKasneci, E., dkk. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. Learning and Individual Differences, 103, 102274. https://doi.org/10.1016/j.lindif.2023.102274"
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#catatan-atribusi-ai",
+    "href": "portfolio/UAS/paper-taida.html#catatan-atribusi-ai",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Catatan atribusi AI",
+    "text": "Catatan atribusi AI\nDraf paper ini disusun dengan bantuan Claude. Penulis memeriksa setiap angka dan klaim terhadap file di PR #28 (K-P02, S-P02, P-P02, dan showcase-tim-12.md), mencocokkan referensi dengan daftar referensi terverifikasi di K-P02, K-P01, dan S-P01, serta menyunting bahasa dan isi akhir."
+  },
+  {
+    "objectID": "portfolio/UAS/paper-taida.html#pemetaan-taida",
+    "href": "portfolio/UAS/paper-taida.html#pemetaan-taida",
+    "title": "Paket Decide Tema 06: Memilih Solusi dengan Decision Matrix",
+    "section": "Pemetaan TAIDA",
+    "text": "Pemetaan TAIDA\n\n\n\n\n\n\n\n\nUnsur\nBagian paper\nIsi utama\n\n\n\n\nAttention\nPendahuluan\nGodaan meminta AI “pilihkan saja” saat tenggat menumpuk\n\n\nTarget\nPendahuluan\nEmpat kemampuan memilih solusi bagi mahasiswa S1 tingkat 1–2\n\n\nInterest\nKonteks masalah\nEstimasi optimis, skor tipis yang menipu, dan risiko jawaban AI\n\n\nDesire\nPaket Decide sebagai solusi\nCara kerja K/S/P-P02, bukti contoh kasus, uji prompt dan pengguna, batasan\n\n\nAction\nMemulai dalam 15–30 menit\nLima langkah mencoba dan memberi umpan balik"
   },
   {
     "objectID": "portfolio/UTS/hasil_1.html",
