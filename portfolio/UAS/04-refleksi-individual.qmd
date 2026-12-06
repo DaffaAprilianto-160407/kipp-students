@@ -7,9 +7,11 @@ title: "Refleksi Individual"
 
 Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
 
-## [Nama — NIM]
+## Muhammad Daffa Aprilianto — 18225043
 
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Sebagai ketua Tim 12, saya menyusun skema kerja berbasis fork dan branch per anggota supaya setiap artefak tercatat atas nama pembuatnya, lalu menggabungkan PR anggota (#1–#5 di fork) dan membuka [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) ke repo resmi. Saya menulis kerangka showcase dan draf Issue ([e5657c3](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/e5657c3)), mengoreksi pembulatan selisih U04 setelah menghitung ulang ([a70d98e](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/a70d98e)), mereview Learning Path dan Agent Package di [PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7), dan memposting usulan penyelarasan tahap D Agent Package dengan P-P02.
+- **Komunikasi dan kolaborasi:** Di awal, Tim 11 mengusulkan agar cukup ketua yang mengumpulkan pekerjaan. Saya mempertahankan skema fork dengan branch per anggota karena dengan cara itu kontribusi tiap anggota tetap bisa ditelusuri di PR #28. Saat menyusun usulan penyelarasan tahap D, saya meminta Aqila sebagai pemilik P-P02 mengecek draf; ia menemukan definisi label [H] yang kurang lengkap dan menambahkan temuan U07, sehingga usulan yang saya posting di PR #7 menjadi lebih akurat. Saya juga meminta Tim 01 mereview C-P01 dan Learning Path agar artefak bersama mendapat reviewer dari tema lain.
+- **Integritas AI:** Saya memakai Claude untuk memahami alur GitHub, menyusun draf pesan koordinasi, draf review, perbandingan tahap D, serta draf paper dan slide. Setiap temuan review saya cocokkan sendiri dengan nomor baris di file asli. Tidak semua keluaran AI benar: satu temuan di draf review C-P01 keliru dan dikoreksi Davin, dan penilaian awal AI terhadap data Tim 11 saya minta diperbaiki karena menyimpulkan tanpa bukti. Pengalaman ini membuat saya memperlakukan keluaran AI sebagai draf yang wajib diperiksa, bukan jawaban akhir.
+- **Pembelajaran:** Saya belajar bahwa peran ketua lebih banyak menjaga alur dan kejujuran data daripada menulis artefak sendiri, misalnya memastikan status PR ditulis apa adanya dan memeriksa ulang angka sebelum digabung. Langkah perbaikan yang dapat diperiksa: menyelesaikan bagian Kontribusi Tim 12 di C-P01 setelah data disepakati dengan Tim 11, dan memastikan setiap temuan review Tim 01 di PR #28 dijawab di PR tersebut.
+
+
