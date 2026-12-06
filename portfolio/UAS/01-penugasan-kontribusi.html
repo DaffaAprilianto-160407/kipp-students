@@ -295,15 +295,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 12 (berpasangan dengan Tim 11) · Tema 06 AI for Academic Problem Solving · November–Desember 2026 · Repo resmi: <a href="https://github.com/azral1962/kipp-triune-academic-commons" class="uri">https://github.com/azral1962/kipp-triune-academic-commons</a> · Fork kerja Tim 12: <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons" class="uri">https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons</a></p>
+<p><strong>Anggota dan peran Tim 12:</strong> Muhammad Daffa Aprilianto (ketua, L/C), Akmal Nararya Hasan (K), Owen Reyhan Martua Pasaribu (S), Aqila Zahra Athaya (P), Davin Manuel Halim (C).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>ID artefak / alur belajar</th>
@@ -315,15 +309,59 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td>K-P02 (06.01.02) Alternatif solusi, keputusan, dan evaluasi nilai</td>
+<td>Mahasiswa S1 tingkat 1–2 yang langsung meminta AI memilihkan solusi saat tenggat menumpuk. Kasus dan akar penyebab diambil dari C-P01.</td>
+<td>Akmal (penulis, uji U05); Daffa (integrasi, cek konsistensi angka)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+<td>PR terbuka, belum di-merge. Direview Tim 01 (Fargudd, <em>request changes</em>); tanggapan sedang dikerjakan.</td>
+</tr>
+<tr class="even">
+<td>S-P02 (06.02.02) Decision matrix, simulasi, dan risiko</td>
+<td>Mahasiswa yang perlu membandingkan alternatif dengan bobot dan menguji kestabilan peringkat.</td>
+<td>Owen (penulis); Daffa (integrasi)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+<td>PR terbuka. Direview Tim 01 (AgastyaTristan, komentar); tanggapan sedang dikerjakan.</td>
+</tr>
+<tr class="odd">
+<td>P-P02 (06.03.02) Solution Critic and Decision Support</td>
+<td>Mahasiswa yang memakai chatbot untuk mengkritik alternatif tanpa diputuskan oleh AI.</td>
+<td>Aqila (penulis, uji U07, v0.3); Daffa (integrasi)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/issues/51">Issue #51</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+<td>PR terbuka. Review Tim 01 (justbanu) sudah ditanggapi dengan v0.3.</td>
+</tr>
+<tr class="even">
+<td>Bahan showcase Tim 12 (<code>showcase-tim-12.md</code>)</td>
+<td>Uji paket tema oleh dua pengguna di luar Tim 11 dan 12 (U03, U04).</td>
+<td>Daffa (bagian 1–2: kerangka TAIDA, draf Issue); Davin (bagian 3–5: uji penerapan, uji paket, bahan C-P01)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a></td>
+<td>PR terbuka.</td>
+</tr>
+<tr class="odd">
+<td>C-P01 (06.04.01) Solusi untuk masalah nyata kehidupan akademik (Tim 11+12)</td>
+<td>Kebutuhan pengguna tema dirangkum Tim 11 di C-P01.</td>
+<td>Tim 11 (penulis utama); Daffa dan Davin (bagian Kontribusi Tim 12, pemeriksaan tahap Decide)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/35">PR #35</a> (dibuka Tim 11)</td>
+<td>PR terbuka. Direview Tim 01 (rosianna-maria) dan Tim 12 (Davin). Bagian Kontribusi Tim 12 masih menunggu kesepakatan data dengan Tim 11.</td>
+</tr>
+<tr class="even">
+<td>LP-06 dan Agent Package (Tim 11+12)</td>
+<td>Satu system prompt gabungan P-P01 → P-P02 untuk siklus PUDAL.</td>
+<td>Tim 11 (penulis); Daffa (review, usulan penyelarasan tahap D bersama Aqila)</td>
+<td><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/7">PR #7</a> (dibuka Tim 11)</td>
+<td>PR terbuka. Usulan penyelarasan tahap D sudah diposting; belum ada reviewer dari tema lain.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+<p><strong>Discovery kebutuhan pengguna:</strong> [Lengkapi sesuai kenyataan: apakah Tim 12 melakukan wawancara awal minimal 3 calon pengguna, kapan, dan ringkasan temuannya tanpa identitas. Jika belum dilakukan, tulis bahwa wawancara awal belum terdokumentasi dan bukti kebutuhan pengguna yang tersedia berasal dari uji U03–U07.]</p>
+<p><strong>Bagian yang saya kerjakan (Daffa, ketua):</strong></p>
+<ul>
+<li>Menyusun skema kerja tim (fork, branch per anggota, PR kecil ke branch tim) agar kontribusi tiap anggota tercatat atas nama masing-masing.</li>
+<li>Menggabungkan PR anggota di fork: <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/pull/1">#1</a>, <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/pull/2">#2</a>, <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/pull/3">#3</a>, <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/pull/4">#4</a>, <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/pull/5">#5</a>, lalu membuka <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a> ke repo resmi.</li>
+<li>Commit: <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/e5657c3">e5657c3</a> kerangka showcase dan draf Issue; <a href="https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/a70d98e">a70d98e</a> koreksi pembulatan selisih U04 (0,05 → 0,06) setelah dihitung ulang.</li>
+<li>Review lintas tim ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/7">PR #7</a> dan komentar usulan penyelarasan tahap D Agent Package dengan P-P02.</li>
+<li>Mengoordinasikan review dengan Tim 01 dan Tim 11.</li>
+</ul>
+<p>Status PR dan review di atas ditulis sesuai keadaan pada 6 Desember 2026.</p>
 
 
 
