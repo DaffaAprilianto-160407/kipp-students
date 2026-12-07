@@ -2206,18 +2206,18 @@
     "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase:"
   },
   {
-    "objectID": "portfolio/UAS/03-showcase.html#alur-penyajian-taida",
-    "href": "portfolio/UAS/03-showcase.html#alur-penyajian-taida",
+    "objectID": "portfolio/UAS/03-showcase.html#rencana-alur-penyajian-taida",
+    "href": "portfolio/UAS/03-showcase.html#rencana-alur-penyajian-taida",
     "title": "Showcase dan Hasil",
-    "section": "Alur penyajian (TAIDA)",
-    "text": "Alur penyajian (TAIDA)\n\n\n\n\n\n\n\n\nUnsur\nIsi\nPembawa\n\n\n\n\nTarget\nMahasiswa memilih solusi dengan decision matrix, keputusan tetap miliknya\nDaffa\n\n\nAttention\nGodaan meminta perpanjangan tenggat atau meminta AI memilihkan\nAkmal\n\n\nInterest\nBobot dulu baru skor; demo P-P02 menolak “pilihkan saja”\nOwen, Aqila\n\n\nDesire\nHasil contoh kasus, uji pengguna, dan kegagalan v0.1 → v0.3\nAqila, Davin\n\n\nAction\nMulai dalam 15–30 menit dan beri umpan balik lewat Issue/PR\nDaffa\n\n\n\nKebutuhan pengguna → artefak → hasil uji → perubahan → keterbatasan: mahasiswa cenderung menyerahkan pilihan kepada AI; paket Decide mengajarkan bobot, skor, dan uji sensitivitas; uji menunjukkan AI sempat condong merekomendasikan dan pengguna ragu memberi skor; P-P02 diperbaiki hingga v0.3; keterbatasannya adalah satu contoh kasus dan uji sekali per skenario.\nPeran II, CI, dan AI: II terlihat dari keputusan tiap anggota atas artefaknya dan pengecekan angka; CI dari integrasi Tim 11–12, review Tim 01, dan review Tim 12 ke Tim 11; AI berperan sebagai alat bantu penyusunan dan sebagai model yang diuji, dengan pemeriksaan manusia."
+    "section": "Rencana alur penyajian (TAIDA)",
+    "text": "Rencana alur penyajian (TAIDA)\nAlur ini disiapkan sebelum ada kepastian format. Karena tidak ada sesi showcase di kelas (lihat bagian akhir), alur ini tidak dibawakan dan disimpan sebagai rencana.\n\n\n\n\n\n\n\n\nUnsur\nIsi\nPembawa\n\n\n\n\nTarget\nMahasiswa memilih solusi dengan decision matrix, keputusan tetap miliknya\nDaffa\n\n\nAttention\nGodaan meminta perpanjangan tenggat atau meminta AI memilihkan\nAkmal\n\n\nInterest\nBobot dulu baru skor; demo P-P02 menolak “pilihkan saja”\nOwen, Aqila\n\n\nDesire\nHasil contoh kasus, uji pengguna, dan kegagalan v0.1 → v0.3\nAqila, Davin\n\n\nAction\nMulai dalam 15–30 menit dan beri umpan balik lewat Issue/PR\nDaffa\n\n\n\nKebutuhan pengguna → artefak → hasil uji → perubahan → keterbatasan: mahasiswa cenderung menyerahkan pilihan kepada AI; paket Decide mengajarkan bobot, skor, dan uji sensitivitas; uji menunjukkan AI sempat condong merekomendasikan dan pengguna ragu memberi skor; P-P02 diperbaiki hingga v0.3; keterbatasannya adalah satu contoh kasus dan uji sekali per skenario.\nPeran II, CI, dan AI: II terlihat dari keputusan tiap anggota atas artefaknya dan pengecekan angka; CI dari integrasi Tim 11–12, review Tim 01, dan review Tim 12 ke Tim 11; AI berperan sebagai alat bantu penyusunan dan sebagai model yang diuji, dengan pemeriksaan manusia."
   },
   {
     "objectID": "portfolio/UAS/03-showcase.html#pertanyaan-dan-saran-dari-tim-lain",
     "href": "portfolio/UAS/03-showcase.html#pertanyaan-dan-saran-dari-tim-lain",
     "title": "Showcase dan Hasil",
     "section": "Pertanyaan dan saran dari tim lain",
-    "text": "Pertanyaan dan saran dari tim lain\nShowcase belum berlangsung per 6 Desember 2026. Bagian ini akan diisi dengan satu pertanyaan substantif dan satu saran dari tim lain, jawaban kami, dan tindak lanjutnya setelah showcase."
+    "text": "Pertanyaan dan saran dari tim lain\nPada pertemuan kelas 7 Desember 2026, dosen menyampaikan bahwa tidak ada sesi presentasi atau showcase di kelas. Karena itu tidak ada tanya-jawab langsung dengan tim lain. Umpan balik dari tim lain diperoleh lewat review Pull Request oleh Tim 01, beserta tanggapan dan perbaikannya, yang dicatat di Review, Uji Pengguna, dan Revisi."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
