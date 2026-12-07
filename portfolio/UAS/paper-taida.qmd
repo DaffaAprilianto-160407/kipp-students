@@ -44,6 +44,10 @@ Memilih solusi tidak cukup dengan intuisi atau satu angka total. Perkiraan waktu
 4. Tempel prompt P-P02 v0.3 ke chatbot untuk meminta kritik dan uji sensitivitas, lalu putuskan sendiri.
 5. Kirim temuan atau saran lewat Issue atau Pull Request di repositori kelas.
 
+## Peran saya di Learning Path dan Case Study
+
+Sebagai ketua Tim 12, saya berpasangan dengan ketua Tim 11 untuk artefak bersama tema ini: Learning Path dan Agent Package ([PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7)) serta Case Study C-P01 ([PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35)). Paket Decide adalah isi tahap D pada siklus PUDAL di Learning Path tersebut. Kontribusi saya pada artefak bersama ini berupa review dan penyelarasan. Di PR #7, saya mereview Learning Path dan Agent Package dengan tiga temuan: status artefak Tim 12 yang sudah usang, kendala "ritme anggota kelompok" yang perlu sumber, dan bukti uji dari luar tim. Saya juga memposting usulan agar tahap D Agent Package selaras dengan P-P02; drafnya dicek Aqila sebagai pemilik P-P02. Selain itu, saya meminta Tim 01 mereview C-P01 dan Learning Path agar artefak bersama mendapat reviewer dari tema lain. Bagian Kontribusi Tim 12 di C-P01 akan dilengkapi setelah datanya disepakati dengan Tim 11.
+
 ## Penutup dan refleksi integritas AI
 
 Paket Decide tidak menjanjikan keputusan yang selalu benar. Nilainya ada pada keputusan yang alasannya jelas, kestabilannya diuji, dan bisa diperbaiki. Sebagai ketua Tim 12, saya mengintegrasikan pekerjaan anggota ke satu Pull Request, memeriksa konsistensi angka antarartefak, dan menyiapkan kerangka showcase. Pelajaran terbesar bagi saya: kegagalan yang tercatat jujur, seperti AI yang sempat condong merekomendasikan, justru menjadi bahan perbaikan paling berguna.
@@ -67,5 +71,5 @@ Draf paper ini disusun dengan bantuan Claude. Penulis memeriksa setiap angka dan
 | Attention | Pendahuluan | Godaan meminta AI "pilihkan saja" saat tenggat menumpuk |
 | Target | Pendahuluan | Empat kemampuan memilih solusi bagi mahasiswa S1 tingkat 1–2 |
 | Interest | Konteks masalah | Estimasi optimis, skor tipis yang menipu, dan risiko jawaban AI |
-| Desire | Paket Decide sebagai solusi | Cara kerja K/S/P-P02, bukti contoh kasus, uji prompt dan pengguna, batasan |
+| Desire | Paket Decide sebagai solusi; Peran saya di Learning Path dan Case Study | Cara kerja K/S/P-P02, bukti contoh kasus, uji prompt dan pengguna, batasan, kaitan dengan Learning Path dan C-P01 |
 | Action | Memulai dalam 15–30 menit | Lima langkah mencoba dan memberi umpan balik |
